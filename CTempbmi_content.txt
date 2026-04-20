@@ -1,0 +1,1148 @@
+Oʻzbekiston Respublikasi
+Oliy ta’lim, fan va innovatsiyalar vazirligi
+Mirzo Ulugʻbek nomidagi
+Oʻzbekiston Milliy universiteti
+
+
+
+
+MAVZU: Kutubxona faoliyatini avtomatlashtirish uchun axborot tizimini ishlab chiqish.
+
+
+BITIRUV MALAKAVIY ISHI
+
+
+Ilmiy rahbar:
+N.Choriyorov
+
+
+Bajardi:
+M.Azamov
+S.Qarshiboyev
+L.Tursunova
+K.Dexqonova
+Axborot tizimlari va texnologiyalari ta’lim 
+yo’nalishi kunduzgi bo’lim 4-kurs talabalari
+
+
+Toshkent 2025
+MUNDARIJA
+I BOB. ONLINE TA’LIM VA TIL O’RGATUVCHI AXBOROT TIZIMLARI HAQIDA UMUMIY TUSHUNCHA8
+1.1.Online ta’limning rivojlanish tarixi va hozirgi holati8
+1.2.Til o’rganishdagi zamonaviy yondashuv usullari10
+1.3.Mavjud til o’rgatuvchi tizimlar tahlili12
+II BOB. ONLAYN TIL O’RGATUVCHI AXBOROT TIZIMINING DASTURIY TA’MINOTINI YARATISH14
+2.1. Ma’lumotlar bazasi modelini yaratish14
+2.2. Tizimning funksional modullarini ishlab chiqish30
+2.3. Foydalanuvchi interfeysi dizaynini yaratish39
+III BOB. ONLINE TIL O’RGATUVCHI AXBOROT TIZIMIDAN FOYDALANISH YO’RIQNOMASI43
+3.1. Foydalanuvchi uchun yo’riqnoma43
+3.2. Administratsiya paneli yo’riqnomasi50
+XULOSA58
+FOYDALANILGAN ADABIYOTLAR60
+ILOVA62
+
+
+KIRISH
+Bugungi kunda kompyuter texnologiyalari inson faoliyatining barcha sohalariga kirib bormoqda. Shu sababli dasturiy ta’minotga bo‘lgan talab, uning muhimlik darajasi kundan-kunga ortib bormoqda. Bu zaruriyat o‘z navbatida dasturchilarga bo‘lgan ehtiyojni oshiribgina qolmasdan, ularning rivojlanishi uchun ham zamin yaratib beradi.
+Hozirda axborot texnologiyalari va sun’iy intellekt jadal taraqqiy etayotgani sababli bu sohada ko‘plab yutuqlarga erishilmoqda. Yurtimizdagi turli sektorlarda: ishlab chiqarish jarayonlari, ofis ishlari, bank operatsiyalari, axborot almashinuv jarayonlari, davlat xizmatlari, ilmiy tadqiqot ishlari, texnikalarni avtomatik va masofadan boshqarish, tibbiyot muassasalarida axborot texnologiyalariga bo‘lgan talab oshib bormoqda. Yangi texnologiyalar ushbu tarmoqlarga joriy etilib, ko‘plab jarayonlar raqamlashtirilmoqda, bu esa ish unumdorligini oshirib, inson omilining kamayishiga olib kelmoqda. Hozirgi vaqtda turli dasturlash tillari mavjud bo‘lib, ularning har biri turli sohalarga oid masalalarni yechishda qo‘llaniladi.
+Jamiyatni axborotlashtirish bugungi davrning asosiy talabiga aylangan bo‘lib, buning asosiy sabablaridan biri texnologiyalarning juda tez rivojlanishidir. Butun dunyo axborot olamiga sho‘ng‘iyotgan, texnologiyalar dunyosida ulg‘ayayotgan bir paytda jamiyatimizni ham shu darajaga yetkazish muhim vazifadir. Chunki hozirgi zamonda har bir sohada axborotni qabul qilish, qayta ishlash va undan foydalanish jarayonlari bir-biri bilan chambarchas bog‘liq holda amalga oshiriladi. Texnika va texnologiyalar taraqqiyoti butun hayotimiz va turmush tarzimizga kirib kelib, ularni tubdan o‘zgartirdi.
+Bu davrda hech bir sohani texnika, texnologiya, kompyuter, aloqa va internet tarmog‘isiz tasavvur qilish qiyin. Chunki har bir sektor jahon bozorida o‘z o‘rnini egallashi uchun texnika va texnologiyalardan unumli foydalanishi, ularni o‘z faoliyatiga moslashtirishi darkor. Shu bilan bir qatorda har bir soha vakillarining internetda o‘z sahifalariga ega bo‘lishi ham muhim rol o‘ynaydi. Ayniqsa, rivojlangan va rivojlanayotgan davlatlarning ta’lim, madaniyat va axborot xizmatlarida internet texnologiyalari va veb-saytlarning o‘rni beqiyos.
+O‘zbekiston Prezidenti Shavkat Mirziyoyev raisligida axborot-kommunikatsiya texnologiyalarini yanada rivojlantirish va xavfsizligini ta’minlash bo‘yicha 2018-yilda xalqaro tajriba va zamonaviy axborot-kommunikatsiya texnologiyalari rivojlanish tendensiyalarini inobatga olgan holda “2018–2021-yillarda “Elektron hukumat” tizimini yanada rivojlantirish strategiyasi”ni ishlab chiqish, “Mirzo Ulug‘bek innovatsiya markazi” rezidentlari tomonidan ko‘rsatiladigan ishlar va xizmatlar hajmini kamida 2 barobarga hamda eksport hajmini 1,8 barobarga oshirish, rezidentlar uchun xorijiy kompaniyalar bilan hamkorlik qilishda va yangi bozorlarga chiqishda ko‘maklashish bo‘yicha tegishli topshiriqlar berildi [1].
+Aloqa va axborot texnologiyalari sohasini rivojlantirishning asosiy vazifalari: O‘zbekistonda raqamlashtirish va axborotlashtirishni jadal rivojlantirish, texnika va telekommunikatsiya vositalarini jamiyatning barcha sohalariga tatbiq etish, har bir segmentda ularni qo‘llash, aholining axborot texnologiyalariga, shu jumladan axborotga bo‘lgan talab va ehtiyojlarini to‘laqonli qondirish, eng muhimi, jahon axborot resurslaridan foydalanishni osonlashtirish va qulaylashtirishdir. Bu omillardan tashqari, fuqarolarning internet tarmog‘idan erkin foydalanib, o‘zi uchun kerakli ma’lumotlar, axborot yoki resurslar almashinuvini ta’minlash ham aloqa va axborot texnologiyalari sohasini rivojlantirishning asosiy tamoyillaridan biridir.
+Misol tariqasida elektron hukumat axborot tizimini oladigan bo‘lsak, ushbu tizim davlat organlarida amalga oshiriladigan barcha ishlarni axborot tizimiga yuklab, jarayonlarni elektron shaklga keltirdi va inson omili ta’sirini sezilarli darajada kamaytirdi. Bu tizim nafaqat davlat organlari, balki barcha fuqarolar, jumladan yuridik va jismoniy shaxslar uchun katta qulayliklar yaratdi. Deyarli barcha hujjat aylanishi elektronlashtirildi, biror ma’lumotnoma olish yoki davlat xizmatlaridan foydalanish endi bir necha tugmalar ketma-ketligi orqali amalga oshirilmoqda.
+Bizni o‘rab turgan olamda axborot oqimi juda katta. Bu oqim shu qadar kengki, uning hajmi kundan-kunga yangi ma’lumotlar bilan boyib bormoqda. Shu sababli barcha korxona va tashkilotlarda, xoh u xususiy, xoh davlat bo‘lsin, ma’lumotlarni to‘g‘ri va samarali saqlash, ulardan qulay foydalanish ustuvor vazifa hisoblanadi. Ilgari korxonalarda hujjatlar va ma’lumotlar qog‘oz, fayl va papkalarda saqlangan bo‘lsa, hozirgi kunda bu axborotlar foydalanish uchun qulay va ish samaradorligi yuqori bo‘lgan axborot texnologiyalari yordamida saqlanadi. Bu texnologiyalar katta hajmdagi ma’lumotlardan tez va unumli foydalanish imkonini beradi.
+Mavzuning asoslanishi va dolzarbligi. Kutubxonalar jamiyatning axborot-madaniy markazlari sifatida katta hajmdagi kitob fondlari, nodir nashrlar va elektron resurslarni saqlaydi. An’anaviy kutubxona xizmatlari ko‘pincha qog‘ozli kataloglar, qo‘lda yuritiladigan hisob-kitoblar va cheklangan qidiruv imkoniyatlari tufayli samarasiz bo‘lib qolmoqda. Kitobxonlarning vaqtini tejash, kutubxona resurslaridan masofadan turib foydalanish imkoniyatini yaratish, kitob fondining holatini real vaqt rejimida kuzatish, kitob berish va qaytarish jarayonlarini avtomatlashtirish bugungi kunning dolzarb vazifalaridir. Shu bois “Kutubxona faoliyatini avtomatlashtirish axborot tizimi”ni yaratish kutubxona xizmatlari sifatini oshirish, kutubxonachilar mehnatini yengillashtirish va kitobxonlarga qulaylik yaratishga xizmat qiladi.
+Mavzuning obyekti va subyekti. Tadqiqot obyekti – kutubxona faoliyati va undagi axborot jarayonlari. Subyekt – kutubxona axborot tizimidan foydalanuvchi kitobxonlar va kutubxona xodimlari.
+Mavzuning maqsadi va vazifalari: Visual Studio muhitida ASP.Net Core texnologiyasidan foydalangan holda kutubxona faoliyatini avtomatlashtiruvchi axborot tizimini yaratish. Buning uchun quyidagi vazifalar belgilandi:
+- Kutubxona faoliyatini avtomatlashtirishning zamonaviy holati va tendensiyalarini o‘rganish;
+- Mavjud kutubxona axborot tizimlarining tahlilini amalga oshirish;
+- Tizimning ma’lumotlar bazasi modelini ishlab chiqish;
+- Tizimning funksional modullarini (kitoblarni qidirish, bron qilish, berish, qaytarish, hisobotlar va boshq.) yaratish;
+- Foydalanuvchi interfeysini (kitobxon va kutubxonachi uchun) loyihalash;
+- Tizimdan foydalanish bo‘yicha yo‘riqnomalarni ishlab chiqish.
+Ilmiy yangiligi. Ushbu tizimni yaratishda zamonaviy ASP.Net Core texnologiyasidan foydalanilgan bo‘lib, unda elektron katalog, kitoblarni bron qilish, foydalanuvchilarni ro‘yxatga olish, kitob berish va qaytarish jarayonlarini avtomatlashtirish, shuningdek, kitob fondi holati to‘g‘risida real vaqt rejimida hisobotlar olish imkoniyatlari joriy etilgan. Tizim orqali kitobxonlar istalgan joydan turib kutubxona fondidan qidirish va kerakli kitobga buyurtma berish imkoniga ega bo‘ladilar.
+Mavzu bo‘yicha adabiyotlar tahlili. Mavzu bo‘yicha adabiyotlarni o‘rganish jarayonida kutubxona axborot tizimlari, ma’lumotlar bazasini loyihalash va veb-dasturlashga oid manbalarga e’tibor qaratildi. Xususan, Chowdhury, G. G., & Chowdhury, S. (2011) “Introduction to Digital Libraries” asarida raqamli kutubxonalar va ularni qurish tamoyillari yoritilgan. Rubin, R. E. (2016) “Foundations of Library and Information Science” kitobida kutubxona va axborot fanlari asoslari bayon etilgan. Dasturlash texnologiyalari bo‘yicha Freeman, A. (2020) “Pro ASP.NET Core 3” asari ASP.Net Core muhitida zamonaviy veb-ilovalar yaratish usullarini ko‘rsatadi. Ma’lumotlar bazasi bo‘yicha Coronel, C., & Morris, S. (2018) “Database Systems: Design, Implementation, & Management” hamda Smith, J. P. (2021) “Entity Framework Core in Action” kabi adabiyotlardan foydalanildi. Shuningdek, West, R. va boshqalar (2022) “SQL Server 2022 Administration Inside Out” asari ma’lumotlar bazasini boshqarish bo‘yicha amaliy ko‘nikmalarni berdi.
+Tadqiqotda qo‘llanilgan uslublarning tavsifi. Ushbu bitiruv malakaviy ishida bir nechta ilmiy-tadqiqot va amaliy usullardan foydalanildi:
+Tahlil usuli. Mavjud va hozirda dolzarb bo‘lgan kutubxona axborot tizimlari o‘rganilib chiqildi, ularning funksionalligi, imkoniyatlari va cheklovlari tahlil qilindi.
+Sintez usuli. Mavjud tizimlar tahlili umumlashtirilib, yangi tizimning funksional tuzilmasi shakllantirildi.
+Modellashtirish usuli. Berilganlar modellari ishlab chiqilib, ma’lumotlar bazasi tuzilmasi loyihalandi va yaratildi, shuningdek foydalanuvchi interfeysi prototipi ishlab chiqildi.
+Tadqiqot natijalarining nazariy va amaliy ahamiyati. Kutubxona faoliyatini avtomatlashtirishning nazariy asoslari, axborot tizimlarini loyihalash metodologiyasi va veb-dasturlash texnologiyalari chuqur o‘rganildi. Natijada kutubxona jarayonlarini avtomatlashtirishga mo‘ljallangan amaliy dasturiy mahsulot yaratildi. Ushbu tizim kutubxona xodimlarining mehnat unumdorligini oshirish, kitobxonlarga qulay xizmat ko‘rsatish, kitob fondidan samarali foydalanish imkonini beradi. Tizim O‘zbekiston kutubxonalari faoliyatini raqamlashtirishga qo‘shilgan amaliy hissa bo‘lib, fuqarolarning axborotga bo‘lgan ehtiyojlarini qondirishda muhim ahamiyat kasb etadi.
+BMI tuzilishi: Ushbu bitiruv malakaviy ishi 57 betdan iborat boʻlib, kirish, 3 bob, xulosa , foydalanilgan adabiyotlar roʻyxati va ilovadan iborat.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+I BOB. KUTUBXONA FAOLIYATINI AVTOMATLASHTIRISH VA AXBOROT TIZIMLARI HAQIDA UMUMIY TUSHUNCHA
+Kutubxona faoliyatini avtomatlashtirishning rivojlanish tarixi va hozirgi holati
+Oxirgi o‘n yillikda raqamli texnologiyalarning jadal rivojlanishi bilan birgalikda kutubxona faoliyatida ham tub o‘zgarishlar sodir bo‘ldi. An’anaviy kutubxonalar (qog‘oz kataloglar, qo‘lda ro‘yxatga olish tizimlari) o‘rnini asta-sekin avtomatlashtirilgan axborot-kutubxona tizimlari (AKT) egallay boshladi. Ilgari faqat yirik ilmiy kutubxonalarda mavjud bo‘lgan avtomatlashtirish vositalari, hozirgi kunda tuman, shahar va hatto maktab kutubxonalarida ham keng qo‘llanilmoqda. Shu jumladan, o‘quvchilar va tadqiqotchilarga axborot xizmati ko‘rsatishda zamonaviy texnologiyalar kutubxona xizmatlariga bo‘lgan yondashuvlarni butunlay o‘zgartirib yubordi [2].
+Kutubxona faoliyatini avtomatlashtirishning rivojlanish bosqichlarini 4 asosiy davrga bo‘lish mumkin: 1980–1990-yillar: Elektron kataloglarning ilk shakllanishi. Bu davrda kutubxonalar qog‘oz kataloglardan elektron kataloglarga o‘ta boshladi. Dastlabki avtomatlashtirilgan tizimlar faqatgina kitoblarni inventarizatsiya qilish va o‘quvchilarga kitoblarni qidirish imkonini berdi. CD-ROM disklarda bibliografik ma’lumotlar bazalari tarqatildi. Biroq hech qanday interaktivlik mavjud emas, tizimlar mahalliy kompyuterlar bilan cheklangan edi [3, 19]. 1995–2005-yillar: Internet va integratsiyalashgan kutubxona tizimlarining kirib kelishi. Internet ommalashuvi bilan birga ALEPH, VTLS, LIBRIS, Irbis kabi integratsiyalashgan kutubxona tizimlari (Integrated Library Systems – ILS) yaratildi. Bu tizimlar yordamida kitoblar elektron katalogdan qidirildi, o‘quvchilar masofadan turib kitoblarga buyurtma berish, elektron resurslardan foydalanish imkoniyatiga ega bo‘ldilar [4].
+2010–2019-yillar: Bulutli texnologiyalar va ochiq kutubxona tizimlari davri. Bu davrda Koha, Evergreen kabi ochiq kodli kutubxona tizimlari keng jamoatchilikka yetib keldi. Kutubxonalar bulutli saqlash xizmatlaridan foydalana boshladi. Shuningdek, “elektron kutubxona” (e-library) tushunchasi shakllandi. Milliy va xalqaro konsorsiumlar (masalan, O‘zbekiston kutubxonalarining elektron kataloglari) orqali resurs almashinuvi yo‘lga qo‘yildi [6].
+2020–2022-yillar: COVID-19 pandemiyasi ta’siri. Pandemiya davrida ko‘plab kutubxonalar jismonan yopilgan bo‘lsa-da, masofaviy xizmat ko‘rsatish tizimlari keskin rivojlandi. Elektron kataloglar, masofaviy buyurtma, elektron yetkazib berish, vebinarlar va onlayn kutubxona darslari keng miqyosda qo‘llanildi. Zoom, Telegram, Google Meet orqali kutubxona xodimlari foydalanuvchilarga masofadan konsultatsiya berdi. Shu o‘rinda, ZiyoNet, Arbor RIKS, O‘zRES elektron resurslaridan foydalanuvchilar soni sezilarli darajada oshdi [7].
+Hozirgi kunda avtomatlashtirilgan kutubxona tizimlari quyidagi xususiyatlari bilan an’anaviy kutubxonalardan ajralib turadi: Elektron katalog (OPAC – Online Public Access Catalog) – foydalanuvchining istalgan joydan turib kitoblar, maqolalar, dissertatsiyalarni qidirish imkoniyati [3].
+Sun’iy intellekt asosidagi tavsiya tizimlari – foydalanuvchining qidiruv tarixiga qarab unga mos kitob va maqolalarni taklif qiladi [6].
+RFID texnologiyalari – kitoblarni avtomatik identifikatsiyalash, o‘g‘irlanishining oldini olish va tez inventarizatsiya qilish imkoniyati [6].
+Mobil kutubxona ilovalari – mobil telefonlar orqali kitob izlash, muddatini uzaytirish, elektron kitoblarni o‘qish imkoniyati [8].
+Haqiqiy vaqtda tahlil va hisobot – o‘quvchilar faolligi, kitoblar aylanishi, eng ko‘p o‘qilgan adabiyotlar bo‘yicha avtomatik statistik hisobotlar [9].
+Shu qatorda yana bir narsani ta’kidlab o‘tish joizki, so‘nggi yillarda O‘zbekistonda ham kutubxona faoliyatini avtomatlashtirish va raqamlashtirish bo‘yicha keng ko‘lamli ishlar amalga oshirilmoqda. O‘zbekiston Respublikasi Prezidentining “Raqamli O‘zbekiston – 2030” strategik dasturi doirasida kutubxonalarni raqamli infratuzilma bilan ta’minlash, elektron kataloglarni yagona tizimga birlashtirish, masofaviy kutubxona xizmatlarini rivojlantirish bo‘yicha chora-tadbirlar belgilangan [1].
+2020-yilda qabul qilingan “Raqamli O‘zbekiston – 2030” strategik dasturida kutubxona va axborot resurslarini raqamlashtirish ustuvor yo‘nalish sifatida belgilandi [1]. O‘zbekiston Respublikasi Prezidentining 2022-yil 28-martdagi PQ–168-son qarorida respublika kutubxonalarida yagona elektron katalog tizimini joriy etish, kutubxonalararo elektron abonent (KEA) tizimini rivojlantirish bo‘yicha aniq vazifalar belgilangan [1].
+2021-yildan boshlab, “Milliy axborot-kutubxona tizimi (MAKT)” loyihasi ishlab chiqilib, unda Alisher Navoiy nomidagi Milliy kutubxona, viloyat kutubxonalari va Oliy ta’lim muassasalari kutubxonalarining elektron kataloglari birlashtirilmoqda.
+O‘zbekistondagi milliy axborot-kutubxona loyihalari: “ZiyoNet” Respublika ta’lim tarmog‘i, “Arbor RIKS” elektron resurslari, O‘zbekiston Respublikasi Prezidenti huzuridagi MAKning elektron katalogi, shuningdek, xorijiy ilmiy bazalarga (Web of Science, Scopus, Springer, Elsevier) ulanish imkoniyatlari keng joriy etilmoqda.
+ 
+Kutubxona faoliyatini avtomatlashtirishning zamonaviy yondashuv usullari
+So‘nggi yillarga kelib kutubxona faoliyatiga yondashuvlar umuman o‘zgardi. An’anaviy usullar (qo‘lda kataloglashtirish, qog‘oz kartotekalar, qo‘lda hisob-kitob) o‘rniga raqamli, tarmoqli va foydalanuvchiga qaratilgan yondashuvlar qo‘llanila boshladi. Bu rivojlanishlar asosan raqamli texnologiyalar, ma’lumotlar bazalari va sun’iy intellekt imkoniyatlarining kuchayishi sababli sodir bo‘ldi [5].
+Kutubxona faoliyatini avtomatlashtirishning zamonaviy yondashuv usullari va metodlarini quyida birma-bir ko‘rib chiqamiz.
+Integratsiyalashgan kutubxona tizimlari (ILS/LMS). Bu yondashuvda kutubxonaning barcha jarayonlari – komplektlash, kataloglashtirish, o‘quvchilarga xizmat ko‘rsatish, jurnallarga yozilish, hisobot – yagona tizim orqali boshqariladi. Misollar: Koha (ochiq kodli), ALEPH 500, LIBRIS, Irbis [2].
+Bulutli kutubxona tizimlari. Kutubxona serverlari va dasturiy ta’minotini sotib olish o‘rniga, bulutli xizmatlardan foydalaniladi. Buning afzalliklari: apparat ta’minotiga ehtiyoj yo‘q, istalgan joydan boshqarish, avtomatik yangilanish. Misollar: OCLC WorldShare, Ex Libris Alma [10].
+RFID texnologiyasiga asoslangan avtomatlashtirish. Har bir kitobga yopishtirilgan RFID teglari orqali kitoblarni guruhli identifikatsiyalash, avtomatik qaytarish va chiqarish shoxobchalari, tez inventarizatsiya imkoniyati yaratiladi [6].
+Sun’iy intellekt va chatbotlar. Kutubxona veb-saytida chatbotlar foydalanuvchilarga kitob qidirish, muddatini uzaytirish, manzil va ish vaqti haqida 24/7 rejimida yordam beradi. Shuningdek, sun’iy intellekt tavsiya tizimlari orqali foydalanuvchiga uning qiziqishiga mos adabiyotlarni taklif etadi [11].
+Mobil kutubxona xizmatlari. Foydalanuvchilar o‘z mobil telefonlari orqali kutubxonaning elektron katalogidan kitoblarni qidirish, buyurtma berish, muddatini uzaytirish, elektron kitoblar va audiokitoblarni yuklab olish imkoniyatiga ega [6].
+Gamifikatsiya. Kutubxonalar o‘quvchilarni kitob o‘qishga rag‘batlantirish uchun o‘yin elementlaridan foydalanmoqda: ball to‘plash, darajalar, “kitobxonlik marafonlari”, reytinglar. Bu usul ayniqsa bolalar va yoshlar kutubxonalarida samarali [6].
+Ochiq fan va ochiq ma’lumotlar yondashuvi. Kutubxonalar nafaqat o‘z fondini boshqaradi, balki ochiq ilmiy ma’lumotlar, preprintlar, dissertatsiyalar va maqolalarni ochiq kirimli repozitoriylarda saqlash va tarqatish bilan shug‘ullanadi. Misollar: DSpace, EPrints, Institutional Repository [8].
+O‘z-o‘ziga xizmat ko‘rsatish shoxobchalari (Self-check kiosklari). O‘quvchilar kutubxona xodimi yordamisiz kitoblarni o‘zi topshirishi va olishi mumkin. Bu usul katta o‘quvchilar oqimiga ega kutubxonalarda vaqtni tejaydi va xizmat sifatini oshiradi [9].
+Mavjud avtomatlashtirilgan kutubxona tizimlarining tahlili
+Hozirgi kunda kutubxona faoliyatini avtomatlashtirishda turli darajadagi va imkoniyatlarga ega bo‘lgan ko‘plab tizimlar mavjud. Ushbu tizimlar o‘z foydalanuvchilari (kutubxona xodimlari va o‘quvchilar) uchun turli qulayliklar yaratib beradi, jumladan vaqtni tejash, qidiruv samaradorligini oshirish, masofaviy xizmatlarni joriy etish.
+Eng mashhur va samarali tizimlar: Koha (ochiq kodli ILS) – dunyodagi eng keng tarqalgan ochiq kodli kutubxona tizimi. Modullari: komplektlash, kataloglashtirish, o‘quvchilarga xizmat, jurnallar, hisobotlar, OPAC. Afzalliklari: bepul, moslashuvchan, ko‘p tilli qo‘llab-quvvatlash, faol hamjamiyat. O‘zbekistonda bir qator oliy o‘quv yurtlari kutubxonalarida joriy etilgan [20].
+ALEPH 500 (Ex Libris) – yirik ilmiy va milliy kutubxonalar uchun mo‘ljallangan tijoriy tizim. Afzalliklari: katta ma’lumotlar bazalarini qayta ishlash quvvati, murakkab qidiruv imkoniyatlari, xalqaro standartlarga to‘liq moslik [21].
+
+Irbis (Rossiya) – MDH mamlakatlarida, jumladan O‘zbekistonda keng qo‘llaniladigan tizim. Afzalliklari: kirill va lotin alifbosini qo‘llab-quvvatlash, GOST standartlariga mosligi, nisbatan arzonligi.
+LIBRIS (Mahalliy ishlab chiqilgan) – O‘zbekiston Milliy kutubxonasi va viloyat kutubxonalarida qo‘llaniladigan tizim. Afzalliklari: O‘zbekiston sharoitiga moslashtirilgan, davlat tilidagi interfeys.
+DSpace va EPrints – institutsional repozoriylar yaratish uchun platformalar. O‘zbekiston oliy ta’lim muassasalarining ilmiy ishlari (dissertatsiyalar, maqolalar) ochiq kirimda saqlanadi.
+OCLC WorldShare – bulutli kutubxona boshqaruvi tizimi. Afzalliklari: global konsorsiumga ulanish, yagona katalog orqali dunyo kutubxonalari fondidan foydalanish, real vaqtda yangilanadi.
+
+II BOB. ONLAYN TIL O’RGATUVCHI AXBOROT TIZIMINING DASTURIY TA’MINOTINI YARATISH
+2.1. Ma’lumotlar bazasi modelini yaratish
+Axborot tizimlarini yaratishda ma’lumotlar bazasi modelining o‘rni beqiyos — u tizimning ishonchliligi, xavfsizligi va barqarorligini ta’minlaydi. Ushbu bitiruv malakaviy ishida Kutubxona faoliyatini avtomatlashtirish axborot tizimini ishlab chiqishda ASP.Net Core va Microsoft SQL Server dan foydalanildi.
+ASP.Net Core – Microsoft kompaniyasi tomonidan yaratilgan, ochiq kodli, ko‘p platformali veb-ilovalarni yaratish uchun qo‘llaniladigan zamonaviy dasturlash freymvorki. U yuqori ishlash samaradorligi, xavfsizlik va keng imkoniyatlar bilan ajralib turadi. ASP.Net Core orqali RESTful API, MVC va Razor Pages yordamida veb-dasturlar yaratish mumkin. U Model-View-Controller (MVC) arxitekturasiga asoslangan bo‘lib, kodni modullashtirish, sinovdan o‘tkazish va qo‘llab-quvvatlashni soddalashtiradi. Model – ma’lumotlar bazasi obyektlari, View – foydalanuvchi interfeysi, Controller – ma’lumotlarni boshqaruvchi qatlam sifatida ishlaydi [12, 17].
+Microsoft SQL Server – kuchli, ishonchli va xavfsiz ma’lumotlar bazasi boshqaruv tizimi. U katta hajmdagi ma’lumotlar bilan ishlash, tranzaksiyalarni boshqarish va yuqori xavfsizlikni ta’minlash imkonini beradi [13, 18].
+ASP.Net Core texnologiyasida ma’lumotlar bazasi bilan ishlash uchun Entity Framework Core (EF Core) dan foydalaniladi. EF Core – C# dasturlash tilidagi obyektlar orqali ma’lumotlar bazasi jadvallari bilan ishlash imkoniyatini yaratuvchi Object Relational Mapping (ORM) texnologiyasidir. Bu xususiyat orqali maxsus SQL so‘rovlarini yozmasdan, jadvallardagi ma’lumotlar ustida CRUD (Create, Read, Update, Delete) amallarini bajarish mumkin [14].
+Tizim yaratish jarayonida ASP.Net Core’ning Migration funksiyasidan foydalanib, ma’lumotlar bazasidagi jadvallarni avtomatik ravishda yaratish imkoniyati mavjud. Migration funksiyasi jadvallardagi har bir o‘zgarishni avtomatik amalga oshiradi — yangi jadval qo‘shadi, mavjud jadvallarni tahrirlaydi va ularni o‘zaro bog‘laydi. Buning uchun Add-Migration va Update-Database buyruqlaridan foydalanish kifoya.
+Ma’lumotlarni ma’lumotlar bazasidan olish uchun LINQ (Language Integrated Query) texnologiyasidan foydalaniladi. LINQ orqali ma’lumotlar ustida qulay va samarali so‘rovlarni amalga oshirish mumkin [14].
+Quyida ishlab chiqilgan axborot tizimidagi asosiy jadvallar (modellar) va ularning o‘zaro munosabatlari tahlil qilinadi.
+2.1.1. Foydalanuvchi (ApplicationUser) modeli
+Foydalanuvchi modeli tizimdagi barcha foydalanuvchilarning (o‘quvchilar, kutubxonachilar, administratorlar) shaxsiy ma’lumotlarini saqlash uchun mo‘ljallangan. U ASP.Net Core Identity’ning IdentityUser klassidan meros oladi.
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (IdentityUser dan meros)
+2
+string
+Ism
+Foydalanuvchining ismi
+3
+string
+Familiya
+Foydalanuvchining familiyasi
+4
+string
+Sharif
+Sharifi (ixtiyoriy)
+5
+string
+Telefon
+Telefon raqami
+6
+string
+Manzil
+Yashash manzili
+7
+DateTime
+TugilganSana
+Tug‘ilgan sanasi
+8
+string
+Turi
+Foydalanuvchi turi (Talaba, O‘qituvchi, Xodim, Admin)
+9
+string
+Fakultet
+Fakulteti (talabalar uchun)
+10
+string
+Guruh
+Guruhi (talabalar uchun)
+11
+string
+TalabaId
+Talaba ID raqami
+12
+DateTime
+RoyxatSanasi
+Tizimda ro‘yxatdan o‘tgan sana
+13
+DateTime
+OxirgiKirish
+Oxirgi tizimga kirgan vaqti
+14
+bool
+Faol
+Hisob faolligi (true/false)
+15
+string
+Rasm
+Profil rasmi manzili
+Ushbu model Beruv, Bron, Jarima, Bildirishnoma, Reyting, FaoliyatLog jadvallari bilan birga ko‘p munosabatda bo‘ladi (bir foydalanuvchiga ko‘plab beruvlar, bronlar, jarimalar va boshqalar tegishli).
+2.1.2. Kitob modeli
+Kitob modeli kutubxona fondidagi barcha kitoblar va boshqa media resurslar (elektron kitob, audiokitob, jurnal, video) haqidagi ma’lumotlarni saqlaydi.
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (A.K.)
+2
+string
+Nomi
+Kitob nomi (majburiy)
+3
+string
+AslNomi
+Asl tildagi nomi
+4
+string
+ISBN
+ISBN raqami
+5
+string
+Tavsif
+Qisqacha tavsif
+6
+string
+Annotatsiya
+Annotatsiya
+7
+int
+NashrYili
+Nashr yili
+8
+int
+SahifalarSoni
+Sahifalar soni
+9
+string
+Nashriyot
+Nashriyot nomi
+10
+string
+Til
+Kitob tili (standart: "uz")
+11
+string
+UDK
+UDK raqami
+12
+string
+BBK
+BBK raqami
+13
+string
+MuallifBelgisi
+Muallif belgisi
+14
+decimal
+Narxi
+Kitob narxi
+15
+string
+Rasm
+Kitob rasmi manzili
+16
+int
+NusxalarSoni
+Jami nusxalar soni
+17
+int
+MavjudNusxalar
+Mavjud nusxalar soni
+18
+bool
+Elektron
+Elektron nusxa mavjudligi
+19
+enum
+MediaTuri
+Media turi (Kitob, ElektronKitob, AudioKitob, Jurnal, Video)
+Kitob modeli quyidagi jadvallar bilan bog‘langan: KitobMuallif – mualliflar bilan ko‘pga ko‘p munosabat, KitobKategoriya – kategoriyalar bilan ko‘pga ko‘p munosabat, KitobNusxa – nusxalar bilan birga ko‘p munosabat (bir kitobga ko‘plab nusxalar), Reyting – baholar bilan birga ko‘p munosabat, Bron – bronlar bilan birga ko‘p munosabat
+2.1.3. KitobNusxa modeli
+KitobNusxa modeli kitoblarning jismoniy va raqamli nusxalarini alohida hisobga olish uchun mo‘ljallangan.
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (A.K.)
+2
+int
+KitobId
+Tashqi kalit – qaysi kitobga tegishli
+3
+string
+InventarRaqami
+Inventar raqami (majburiy)
+4
+string
+BarKod
+Barkod raqami
+5
+string
+RFID
+RFID tegi raqami
+6
+string
+Holati
+Nusxa holati (Mavjud, Berilgan, Ta’mirda, Yo‘qolgan)
+7
+string
+JismoniyHolati
+Jismoniy holati (Yangi, Yaxshi, Eskirgan, Shikastlangan)
+8
+string
+Joylashuv
+Joylashuv manzili (zal, javon)
+9
+bool
+OquvZalidanChiqmaydi
+O‘quv zalidan chiqmaydigan nusxa
+10
+string
+FaylManzili
+Raqamli nusxa uchun fayl manzili
+11
+string
+FaylFormati
+Fayl formati (PDF, MP3, EPUB, MP4)
+12
+long
+FaylHajmi
+Fayl hajmi (baytlarda)
+KitobNusxa modeli Kitob jadvaliga ko‘pga bir munosabatda (bir kitobga ko‘plab nusxalar) va Beruv jadvali bilan birga ko‘p munosabatda (bir nusxa ko‘p marta berilishi mumkin).
+2.1.4. Muallif modeli
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (A.K.)
+2
+string
+Ism
+Ismi (majburiy)
+3
+string
+Familiya
+Familiyasi (majburiy)
+4
+string
+Sharif
+Sharifi
+5
+string
+Taxallus
+Taxallusi
+6
+DateTime
+TugilganSana
+Tug‘ilgan sanasi
+7
+DateTime
+VafotSana
+Vafot sanasi
+8
+string
+Biografiya
+Biografiyasi
+9
+string
+Davlat
+Davlati
+10
+string
+Rasm
+Rasm manzili
+Muallif KitobMuallif orqali kitoblar bilan ko‘pga ko‘p munosabatda bo‘ladi.
+2.1.5. Kategoriya modeli
+Kategoriya modeli ierarxik tuzilmani qo‘llab-quvvatlaydi (ota-kategoriya va ichki kategoriyalar).
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (A.K.)
+2
+string
+Nomi
+Kategoriya nomi (majburiy)
+3
+string
+Tavsif
+Tavsif
+4
+int
+OtaKategoriyaId
+Ota kategoriya ID (o‘z-o‘ziga bog‘lanish)
+Kategoriya KitobKategoriya orqali kitoblar bilan ko‘pga ko‘p munosabatda bo‘ladi.
+2.1.6. Beruv (Kitob berish) modeli
+Beruv modeli kitoblarning o‘quvchilarga berilish jarayonini boshqaradi.
+Maydon
+Turi
+Nomi
+Izoh
+1
+int
+Id
+Asosiy kalit (A.K.)
+2
+string
+FoydalanuvchiId
+Tashqi kalit – foydalanuvchi ID (IdentityUser bilan bog‘lanadi)
+3
+int
+KitobNusxaId
+Tashqi kalit – kitob nusxasi ID
+4
+string
+BeruvRaqami
+Beruv raqami (avtomatik yaratiladi)
+5
+DateTime
+BerilganSana
+Berilgan sana
+6
+DateTime
+QaytarishMuddati
+Qaytarish muddati (standart 30 kun)
+7
+DateTime
+QaytarilganSana
+Qaytarilgan sana
+8
+string
+Holati
+Holati (Berilgan, Qaytarilgan, MuddatiO‘tgan, Uzaytirilgan)
+Beruv modeli Foydalanuvchi va KitobNusxa jadvallari bilan ko‘pga bir, Jarima jadvali bilan esa birga ko‘p munosabatda.
+2.1.7. Boshqa modellar (qisqacha)
+Quyidagi modellar ham tizimda mavjud bo‘lib, ularning strukturasini qisqacha tavsiflaymiz:
+Model
+Vazifasi
+Asosiy maydonlari
+Bron
+Kitobni oldindan band qilish
+FoydalanuvchiId, KitobId, BronSana, AmalMuddati, Holati
+Jarima
+Kechiktirilgan yoki shikastlangan kitoblar uchun jarima hisoblash
+FoydalanuvchiId, BeruvId, Miqdor, JarimaTuri, Holati
+Reyting
+Kitoblarga baho va sharh qoldirish
+FoydalanuvchiId, KitobId, Baho (1-5), Sharh
+Bildirishnoma
+Foydalanuvchilarga xabarlar yuborish
+FoydalanuvchiId, Sarlavha, Matn, Tur, Oqilgan
+FaoliyatLog
+Tizimdagi barcha harakatlarni kuzatish
+FoydalanuvchiId, AmalTuri, Tavsif, IP, Qurilma, SanaEndi jadvallarning o’zaro diagrammasiga to’xtalsak.
+
+2.1.1-rasm. Jadvallar ulanish diagrammasi 1-qism.
+
+2.1.1-rasm. Jadvallar ulanish diagrammasi 2-qism.
+2.1.1-rasmlarda berilganlar bazasidagi jadvallarning o’zaro ulanish diagrammasi tasvirlangan. Tizim 9 ta jadvaldan tashkil topgan. Jadvallar asosan birga ko’p (1:M) usulda ulangan, ba’zi jadvallar ko’pga ko’p (M:M) ulangan. Loyihaning berilganlar bazasi maksimal tez va samarali ishlashi uchun alohida e’tibor berib loyihalangan, jadvallar ulanishi va ularning atributlari tanlanishida eng optimal yechimlar tanlangan.
+Loyiha yaratilishida 9 ta modeldan foydalanilgan bular: Platforma, Oqituvchi, Kurslar, KursOqituvchilar, Darslar, Aloqalar, Test, User va UserKurs modellari. Endi ularga birma bir izoh berib chiqsak.
+
+2.1.2-rasm. Sotuv modeli.
+2.1.2-rasmda Sotuv modeli aks ettirilgan. Sotuv modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilar tomonidan kitoblarni sotib olish jarayoniga oid ma’lumotlar saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (sotib oluvchini ApplicationUser modeliga bog‘lovchi tashqi kalit), KitobId (sotilgan kitobni Kitob modeliga bog‘lovchi tashqi kalit), SotibOlinganSana (sotib olingan vaqt, standart qiymati DateTime.Now), TolanganNarx (to‘langan summa) va TolovUsuli (to‘lov usuli) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi va Kitob nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model boshqa modellar bilan bog‘lanadi.
+
+2.1.3-rasm. Reyting modeli.
+2.1.3-rasmda Reyting modeli aks etgan, Reyting modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilar tomonidan kitoblarga berilgan baho va sharhlar saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (baholovchi foydalanuvchini Foydalanuvchi modeliga bog‘lovchi tashqi kalit), KitobId (baholanayotgan kitobni Kitob modeliga bog‘lovchi tashqi kalit), Baho (1 dan 5 gacha bo‘lgan qiymat, majburiy), Sharh (ixtiyoriy, maksimal 1000 belgidan iborat izoh), YaratilganSana (bahoning yaratilgan vaqti, standart qiymati DateTime.Now) va TahrirlanganSana (bahoning oxirgi tahrirlangan vaqti, ixtiyoriy) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi va Kitob nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model boshqa modellar bilan bog‘lanadi.
+
+2.1.4-rasm. Muallif modeli.
+2.1.4-rasmda Muallif modeli ko’rsatilgan. Muallif modeli tizimdagi jadvallardan biri bo‘lib, unda kitob mualliflarining shaxsiy maʼlumotlari saqlanadi. Model Id (asosiy kalit), Ism (majburiy, maksimal 100 belgi), Familiya (majburiy, maksimal 100 belgi), Sharif (ixtiyoriy, maksimal 100 belgi), Taxallus (ixtiyoriy, maksimal 100 belgi), TugilganSana (ixtiyoriy, faqat sana formati), VafotSana (ixtiyoriy, faqat sana formati), Biografiya (ixtiyoriy, maksimal 2000 belgi), Davlat (ixtiyoriy) va Rasm (ixtiyoriy) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda KitobMualliflari nomli navigatsiya xususiyati mavjud bo‘lib, u KitobMuallif orqali kitoblar bilan ko‘pga ko‘p munosabatda bog‘lanadi.
+
+2.1.5-rasm. KitobNusxa modeli 1-rasm.
+
+2.1.5-rasm. KitobNusxa modeli 2-rasm.
+2.1.5-rasmda KitobNusxa modeli ko’rsatilgan, KitobNusxa modeli tizimdagi jadvallardan biri bo‘lib, unda kitoblarning jismoniy va raqamli nusxalarini alohida hisobga olish uchun maʼlumotlar saqlanadi. Model Id (asosiy kalit), KitobId (kitobni Kitob modeliga bog‘lovchi tashqi kalit), InventarRaqami (majburiy, maksimal 50 belgi), BarKod (ixtiyoriy, maksimal 100 belgi), RFID (ixtiyoriy, maksimal 100 belgi), SotuvgaQoyilgan (mantiqiy qiymat, standart false), QabulQilinganSana (qabul qilingan vaqt, standart DateTime.Now), KelibChiqishi (ixtiyoriy, masalan "Sotib olingan", "Sovg‘a"), Narxi (ixtiyoriy, valyuta formati), Holati (standart "Mavjud" – "Mavjud", "Berilgan", "Ta'mirda", "Yo'qolgan"), JismoniyHolati (standart "Yaxshi" – "Yangi", "Yaxshi", "Eskirgan", "Shikastlangan"), Joylashuv (ixtiyoriy, maksimal 100 belgi), OquvZalidanChiqmaydi (mantiqiy, standart false), Cheklangan (mantiqiy, standart false), OxirgiInventarizatsiya (ixtiyoriy), Izoh (ixtiyoriy, maksimal 500 belgi), FaylManzili (ixtiyoriy), FaylFormati (ixtiyoriy), FaylHajmi (ixtiyoriy, baytlarda) va YuklabOlishMumkin (mantiqiy, standart true) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Kitob va Beruvlar nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model Kitob bilan ko‘pga bir va Beruv bilan birga ko‘p munosabatda bog‘lanadi.
+
+2.1.6-rasm. KitobMuallif modeli.
+2.1.6-rasmda KitobMuallif modeli aks etgan, KitobMuallif modeli tizimdagi jadvallardan biri bo‘lib, u Kitob va Muallif jadvallari orasida ko‘pga ko‘p munosabatni taʼminlash uchun xizmat qiladi. Model KitobId (kitobni Kitob modeliga bog‘lovchi tashqi kalit) va MuallifId (muallifni Muallif modeliga bog‘lovchi tashqi kalit) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Kitob va Muallif nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida bir kitob bir nechta muallifga va bir muallif bir nechta kitobga bog‘lanishi mumkin. Ushbu model alohida asosiy kalitga (Id) ega emas, chunki u ikki jadvalni bog‘lovchi oraliq (jumlama) jadval vazifasini bajaradi.
+
+2.1.7-rasm. KitobKategoriya modeli.
+2.1.7-rasmda KitobKategoriya modeli ko’rsatilgan. KitobKategoriya modeli tizimdagi jadvallardan biri bo‘lib, u Kitob va Kategoriya jadvallari orasida ko‘pga ko‘p munosabatni taʼminlash uchun xizmat qiladi. Model KitobId (kitobni Kitob modeliga bog‘lovchi tashqi kalit) va KategoriyaId (kategoriyani Kategoriya modeliga bog‘lovchi tashqi kalit) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Kitob va Kategoriya nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida bir kitob bir nechta kategoriyaga va bir kategoriya bir nechta kitobga bog‘lanishi mumkin. Ushbu model alohida asosiy kalitga (Id) ega emas, chunki u ikki jadvalni bog‘lovchi oraliq (jumlama) jadval vazifasini bajaradi.
+
+2.1.8-rasm. Kitob modeli 1-rasm.
+
+2.1.8-rasm. Kitob modeli 2-rasm.
+
+2.1.8-rasm. Kitob modeli 3-rasm.
+
+2.1.8-rasm. Kitob modeli 4-rasm.
+2.1.8-rasmda Kitob modeli aks ettirilgan. Kitob modeli tizimdagi asosiy jadvallardan biri bo‘lib, unda kutubxona fondidagi barcha kitoblar va boshqa media resurslar (elektron kitob, audiokitob, jurnal, video) haqidagi maʼlumotlar saqlanadi. Model Id (asosiy kalit), Nomi (majburiy, maksimal 500 belgi), AslNomi (ixtiyoriy, maksimal 500 belgi), ISBN (ixtiyoriy, maksimal 20 belgi), Tavsif (ixtiyoriy, maksimal 1000 belgi), Annotatsiya (ixtiyoriy, maksimal 1000 belgi), NashrYili (ixtiyoriy), SahifalarSoni (ixtiyoriy), Nashriyot (ixtiyoriy), Shahar (ixtiyoriy), Til (ixtiyoriy, standart "uz", maksimal 50 belgi), UDK (ixtiyoriy, maksimal 50 belgi), BBK (ixtiyoriy, maksimal 50 belgi), MuallifBelgisi (ixtiyoriy, maksimal 50 belgi), Narxi (ixtiyoriy, valyuta formati), Rasm (ixtiyoriy), QoshilganSana (standart DateTime.Now), TahrirlanganSana (ixtiyoriy), NusxalarSoni (standart 1), MavjudNusxalar (standart 1), Elektron (mantiqiy, standart false), ElektronManzil (ixtiyoriy), ElektronFayl (ixtiyoriy, bayt massivi), FaylFormati (ixtiyoriy), KorishlarSoni (standart 0), OrtachaBaho (standart 0), BaholarSoni (standart 0) va MediaTuri (enum – Kitob, ElektronKitob, AudioKitob, Jurnal, Video, standart Kitob) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda KitobMualliflari, KitobKategoriyalari, KitobNusxalari, Reytinglar va Bronlar nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model Muallif bilan ko‘pga ko‘p (orqali KitobMuallif), Kategoriya bilan ko‘pga ko‘p (orqali KitobKategoriya), KitobNusxa, Reyting va Bron bilan birga ko‘p munosabatda bog‘lanadi.
+
+2.1.9-rasm. Kategoriya modeli.
+2.1.9-rasmda Kategoriya modeli aks etgan. Kategoriya modeli tizimdagi jadvallardan biri bo‘lib, unda kitoblarni turkumlash va ierarxik tuzilma (ota-kategoriya va ichki kategoriyalar) asosida boshqarish uchun maʼlumotlar saqlanadi. Model Id (asosiy kalit), Nomi (majburiy, maksimal 100 belgi), Tavsif (ixtiyoriy, maksimal 500 belgi) va OtaKategoriyaId (ixtiyoriy, o‘z-o‘ziga bog‘lanuvchi tashqi kalit) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda OtaKategoriya (yuqori darajadagi kategoriyaga havola), IchkiKategoriyalar (ushbu kategoriya ichidagi pastki kategoriyalar ro‘yxati) va KitobKategoriyalari (ushbu kategoriyaga tegishli kitoblar bilan bog‘lovchi oraliq jadval) nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model o‘z-o‘ziga birga ko‘p munosabatda (bir kategoriya ichida ko‘plab ichki kategoriyalar) va Kitob bilan ko‘pga ko‘p munosabatda (orqali KitobKategoriya) bog‘lanadi.
+
+2.1.10-rasm. Jarima modeli.
+2.1.10-rasmda Jarima modeli ko’rsatilgan. Jarima modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilarga kitoblarni kechiktirib qaytarganlik, shikastlaganlik yoki yo‘qotganlik uchun qo‘llaniladigan jarimalar haqidagi maʼlumotlar saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (jarimaga tortilayotgan foydalanuvchini ApplicationUser modeliga bog‘lovchi tashqi kalit, majburiy), BeruvId (jarima qaysi beruv operatsiyasiga tegishli ekanligini ko‘rsatuvchi tashqi kalit, ixtiyoriy), Miqdor (jarima summasi, majburiy, valyuta formati), Valyuta (standart "UZS"), JarimaTuri (standart "Kechiktirilgan" – "Kechiktirilgan", "Shikastlangan", "Yo'qolgan"), Sabab (jarima sababi, majburiy, maksimal 500 belgi), BerilganSana (jarima berilgan vaqt, standart DateTime.Now), TolanganSana (jarima to‘langan vaqt, ixtiyoriy), Holati (standart "Kutilmoqda" – "Kutilmoqda", "To'langan", "Bekor qilingan"), TolovUsuli (ixtiyoriy, masalan "Naqd", "Karta", "Click", "Payme") va Izoh (ixtiyoriy) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi va Beruv nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model ApplicationUser va Beruv modellari bilan ko‘pga bir munosabatda bog‘lanadi.
+
+2.1.11-rasm. Foydalanuvchi modeli 1-rasm.
+
+2.1.11-rasm. Foydalanuvchi modeli 2-rasm.
+
+2.1.11-rasm. Foydalanuvchi modeli 3-rasm.
+Foydalanuvchi modeli tizimdagi asosiy jadvallardan biri bo‘lib, unda kutubxonadan foydalanuvchi barcha shaxslar (talabalar, o‘qituvchilar, xodimlar, administratorlar) haqidagi maʼlumotlar saqlanadi. Model Id (asosiy kalit), Ism (majburiy, maksimal 50 belgi), Familiya (majburiy, maksimal 50 belgi), Sharif (ixtiyoriy, maksimal 50 belgi), Email (majburiy, email formati, maksimal 100 belgi), Parol (majburiy, real loyihada hash qilinadi), Telefon (ixtiyoriy, telefon formati, maksimal 20 belgi), Manzil (ixtiyoriy, maksimal 200 belgi), TugilganSana (ixtiyoriy, faqat sana formati), Turi (standart "Talaba" – "Talaba", "O'qituvchi", "Xodim", "Admin"), Fakultet (ixtiyoriy), Guruh (ixtiyoriy), TalabaId (ixtiyoriy), RoyxatSanasi (standart DateTime.Now), OxirgiKirish (ixtiyoriy), AmalMuddati (standart bir yil), Faol (mantiqiy, standart true), Rasm (ixtiyoriy) va Izoh (ixtiyoriy, maksimal 500 belgi) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Beruvlar, Bronlar, Jarimalar, Bildirishnomalar, Reytinglar va FaoliyatLoglari nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model Beruv, Bron, Jarima, Bildirishnoma, Reyting va FaoliyatLog modellari bilan birga ko‘p munosabatda bog‘lanadi.
+
+2.1.12-rasm. FaoliyatLog modeli.
+FaoliyatLog modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilar tomonidan tizimda bajarilgan barcha harakatlar (kitob olish, qaytarish, bron qilish, tizimga kirish va boshqalar) kuzatiladi va saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (amalni bajargan foydalanuvchini Foydalanuvchi modeliga bog‘lovchi tashqi kalit, ixtiyoriy), AmalTuri (amal turi, masalan "Login", "Berish", "Qaytarish", majburiy, maksimal 50 belgi), Tavsif (amal haqida batafsil maʼlumot, majburiy, maksimal 500 belgi), IP (foydalanuvchining IP manzili, ixtiyoriy, maksimal 45 belgi), Qurilma (foydalanuvchi foydalanayotgan qurilma haqida maʼlumot, ixtiyoriy, maksimal 500 belgi) va Sana (amal bajarilgan vaqt, standart DateTime.Now) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi nomli navigatsiya xususiyati mavjud bo‘lib, u orqali model Foydalanuvchi bilan ko‘pga bir munosabatda bog‘lanadi.
+
+2.1.13-rasm. Bron modeli.
+Bron modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilar tomonidan kitoblarni oldindan band qilish (rezervatsiya qilish) jarayoni haqidagi maʼlumotlar saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (bron qilayotgan foydalanuvchini ApplicationUser modeliga bog‘lovchi tashqi kalit, majburiy), KitobId (bron qilinayotgan kitobni Kitob modeliga bog‘lovchi tashqi kalit, majburiy), BronSana (bron qilingan vaqt, standart DateTime.Now), AmalMuddati (bronning amal qilish muddati, standart 3 kun), Holati (standart "Faol" – "Faol", "Bekor qilingan", "Bajarilgan"), KitobNusxaId (qaysi aniq nusxa bron qilinganligini ko‘rsatuvchi tashqi kalit, ixtiyoriy) va Izoh (ixtiyoriy, maksimal 500 belgi) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi, Kitob va KitobNusxa nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model ApplicationUser, Kitob va KitobNusxa modellari bilan ko‘pga bir munosabatda bog‘lanadi.
+
+2.1.13-rasm. Bildirishnoma modeli.
+Bildirishnoma modeli tizimdagi jadvallardan biri bo‘lib, unda foydalanuvchilarga yuboriladigan turli xabarlar (kitob qaytarish muddati haqida eslatma, jarima haqida bildirishnoma, yangiliklar va boshqalar) saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (bildirishnoma yuborilayotgan foydalanuvchini Foydalanuvchi modeliga bog‘lovchi tashqi kalit, majburiy), Sarlavha (bildirishnoma sarlavhasi, majburiy, maksimal 200 belgi), Matn (bildirishnoma matni, majburiy, maksimal 1000 belgi), YuborilganSana (yuborilgan vaqt, standart DateTime.Now), Oqilgan (mantiqiy qiymat, standart false), OqilganSana (o‘qilgan vaqt, ixtiyoriy), Tur (bildirishnoma turi – "Umumiy", "Muddat", "Jarima", "Yangilik", standart "Umumiy") va Havola (ixtiyoriy, qo‘shimcha havola) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi nomli navigatsiya xususiyati mavjud bo‘lib, u orqali model Foydalanuvchi bilan ko‘pga bir munosabatda bog‘lanadi.
+
+2.1.13-rasm. Beruv modeli.
+Beruv modeli tizimdagi asosiy jadvallardan biri bo‘lib, unda kitoblarning foydalanuvchilarga berilishi va qaytarilishi jarayoniga oid barcha maʼlumotlar saqlanadi. Model Id (asosiy kalit), FoydalanuvchiId (kitob olayotgan foydalanuvchini ApplicationUser modeliga bog‘lovchi tashqi kalit, majburiy), KitobNusxaId (berilayotgan kitob nusxasini KitobNusxa modeliga bog‘lovchi tashqi kalit, majburiy), BeruvRaqami (beruvning unikal raqami, avtomatik yaratiladi), BerilganSana (berilgan vaqt, standart DateTime.Now), QaytarishMuddati (qaytarish muddati, standart 30 kun), QaytarilganSana (qaytarilgan vaqt, ixtiyoriy), Holati (standart "Berilgan" – "Berilgan", "Qaytarilgan", "MuddatiO‘tgan", "Uzaytirilgan"), UzaytirishlarSoni (standart 0), UzaytirilganMuddat (ixtiyoriy), BerganXodim (kitobni bergan kutubxona xodimi, ixtiyoriy), QabulQilganXodim (kitobni qabul qilgan xodim, ixtiyoriy) va Izoh (ixtiyoriy, maksimal 500 belgi) kabi xususiyatlardan tashkil topgan. Shuningdek, modelda Foydalanuvchi, KitobNusxa va Jarimalar nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model ApplicationUser va KitobNusxa bilan ko‘pga bir, Jarima bilan esa birga ko‘p munosabatda bog‘lanadi.
+
+2.1.14-rasm. ApplicationUser modeli.
+ApplicationUser modeli tizimdagi asosiy jadvallardan biri bo‘lib, u ASP.Net Core Identity’ning IdentityUser klassidan meros oladi va kutubxonadan foydalanuvchi barcha shaxslarning (talabalar, o‘qituvchilar, xodimlar, administratorlar) autentifikatsiya va avtorizatsiya maʼlumotlarini saqlaydi. Model Identity’dan meros qilib olingan Id, UserName, Email, PasswordHash kabi xususiyatlardan tashqari, Ism, Familiya, Sharif (ixtiyoriy), Telefon (ixtiyoriy), Manzil (ixtiyoriy), TugilganSana (ixtiyoriy), Turi (standart "Talaba" – "Talaba", "O'qituvchi", "Xodim", "Admin"), Fakultet (ixtiyoriy), Guruh (ixtiyoriy), TalabaId (ixtiyoriy), RoyxatSanasi (standart DateTime.Now), OxirgiKirish (ixtiyoriy), AmalMuddati (ixtiyoriy), Faol (mantiqiy, standart true), Rasm (ixtiyoriy) va Izoh (ixtiyoriy) kabi qo‘shimcha xususiyatlardan ham tashkil topgan. Shuningdek, modelda Beruvlar, Bronlar, Jarimalar, Bildirishnomalar, Reytinglar va FaoliyatLoglari nomli navigatsiya xususiyatlari mavjud bo‘lib, ular yordamida model Beruv, Bron, Jarima, Bildirishnoma, Reyting va FaoliyatLog modellari bilan birga ko‘p munosabatda bog‘lanadi.
+Endi modellarni ma’lumotlar bazasi bilan bog’lab turuvchi Controllerga to’xtalsak. Controllerlar tizimdagi eng asosiy vazifalarni bajaradi, ya’ni tizimning barcha mexanikasi u orqali ishlaydi, ma’lumotlar bazasi bilan ko’rinishlar orasida bog’liqlikni ta’minlab beradi. Ma’lumotlar bazasini yaratishi, o’chirishi yoki avval yaratilgan bazadan foydalanishi mumkin. Shu bilan birga ko’rinishga chiqariladigan barcha ma’lumotlar, u orqali chaqiriladi, filter qilinadi, taqsimlanadi, bitta gap bilan aytganda barcha boshqaruvni, barcha mexanizmni o’zi yaratadi. Tizimda 2 ta Controller class mavjud, ularning biri ma’lumotlar bazasi bilan bog’liqlikni ta’minlab bersa ikkinchisi ko’rinishlarni boshqaradi. Bu bo’limda ma’lumotlar bazasi bilan ulanishni ta’minlovchi ApplicationDbContext controller classi haqida ma’lumot beriladi. Ikkinchi controller haqida foydalanuvchi interfeysiga bag’ishlangan bo’limda to’liq ko’rib chiqamiz.
+
+2.1.15-rasm. AppDbContext classi.
+2.1.11-rasmda AppDbContext classi aks ettirilgan. ApplicationDbContext klassi tizimdagi maʼlumotlar bazasi bilan ishlash uchun asosiy kontekst bo‘lib, u IdentityDbContext<ApplicationUser> dan meros oladi va ASP.Net Core Identity tizimini qo‘llab-quvvatlaydi. Ushbu kontekst orqali Kitoblar, KitobNusxalari, Mualliflar, Kategoriyalar, Beruvlar, Bronlar, Jarimalar, Bildirishnomalar, Reytinglar, FaoliyatLoglar va Sotuvlar kabi barcha jadvallar uchun DbSet xususiyatlari yaratilgan. OnModelCreating metodida modellar orasidagi munosabatlar (Kitob va Kategoriya o‘rtasidagi ko‘pga ko‘p, Kitob va Muallif o‘rtasidagi ko‘pga ko‘p, shuningdek, Beruv, Bron, Jarima kabi jadvallar orasidagi bog‘lanishlar) o‘rnatilgan, o‘chirish qoidalari (Cascade, Restrict, SetNull) belgilangan, unikal indekslar (ISBN, InventarRaqami, Email, TalabaId) va qo‘shma indekslar yaratilgan hamda vaqt maydonlari uchun standart qiymatlar (GETDATE()) berilgan.
+
+2.2. Tizimning funksional modullarini ishlab chiqish
+Kutubxona faoliyatini avtomatlashtirish axborot tizimini yaratishda foydalanuvchilarning turli ehtiyojlarini qondirish va platformani qulay shaklda, ya'ni har bir foydalanuvchi (talaba, o‘qituvchi, kutubxona xodimi, administrator) mustaqil ravishda kitob qidirish, bron qilish, olish va qaytarish jarayonlarini amalga oshirishi mumkin bo‘lgan darajada sodda tizimni yaratish uchun modullarga ajratilgan tizimli arxitekturadan foydalanildi.
+
+2.2.1-rasm. Login Controlleri 1-qism.
+2.2.1-rasmda Login controlleri aks etgan, bu controller bir nechta qismlardan tashkil topgan bu birinchi qismi hisoblanadi, uning vazifasi foydalanuvchilardan login va parollarni olishdir, shuning uchun unga [HttpGet] atributi berilgan.
+
+2.2.2-rasm. Login Controlleri 2-qism.
+2.2.2-rasmda Login va autentifikatsiya moduli (davomi). Login controllerining ikkinchi asosiy qismi aks etgan. Birinchi qism yordamida foydalanuvchilardan olingan login (email yoki username) va parol ikkinchi qismda ma’lumotlar bazasidagi ma’lumotlar bilan tekshirib ko‘riladi, ya’ni agar foydalanuvchi oldin ro‘yxatdan o‘tgan bo‘lsa va uning hisobi faol (Faol = true) bo‘lsa, tizimga kirishga ruxsat etiladi. Agar foydalanuvchi ro‘yxatdan o‘tmagan bo‘lsa yoki paroli noto‘g‘ri bo‘lsa, tizimga kirish taqiqlanadi va tegishli xatolik xabari chiqariladi. Muvaffaqiyatli kirgandan so‘ng, foydalanuvchi turiga qarab (Talaba, O‘qituvchi, Xodim, Admin) unga mos interfeys va ruxsatlar ochiladi.
+Kutubxona fondi va kitoblar moduli. Bu modulda kutubxonadagi barcha kitoblar va media resurslar jamlangan bo‘ladi, jumladan kitoblarning asosiy ma’lumotlari (nomi, muallifi, nashriyoti, yili), annotatsiyalari, rasmlari va elektron nusxalari (PDF, EPUB, audiokitob, video). Ushbu modulda kitoblar fan tarmoqlari, janrlar yoki kategoriyalar bo‘yicha tartibga solingan. Misol uchun, kutubxona fondini adabiyot, fan, texnika, san’at, tarix, darsliklar kabi asosiy kategoriyalarga bo‘lish mumkin. Har bir kategoriya ichida kitoblar yanada kichik ichki kategoriyalarga ajratilgan (masalan, "Adabiyot" kategoriyasi ichida "O‘zbek adabiyoti", "Jahon adabiyoti", "She’riyat", "Nasr" va boshqalar). Har bir kitob uchun uning nusxalari (KitobNusxa jadvali orqali) alohida hisobga olinadi, har bir nusxaning inventar raqami, barkodi, RFID tegi, joylashuvi va jismoniy holati kabi ma’lumotlari saqlanadi. Foydalanuvchi kitobni qidirganda, uning mavjud nusxalari (MavjudNusxalar > 0) va qayerda joylashganligi haqida to‘liq ma’lumot olishi mumkin.
+
+
+2.2.3-rasm. Kurslar Controlleri.
+2.2.3-rasmda Kurslar controlleri ko’rsatilgan. Bu controller umumiy kurslar kontentini aks ettiradi, ya’ni mavjud bo’lgan barcha kurslarni ko’rsatadi. Controllerning asosiy vazifasi ma’lumotlar bazasida mavjud bo’lgan barcha kurslarni bazadan olib ko’rinishda aks ettirish. Barcha mavjud kurslar interfeysda aks etgandan so’ng foydalanuvchilarga ancha qulaylik paydo bo’ladi va tizimdan foydalanish ancha osonlashadi.
+
+2.2.4-rasm. Darslar Controlleri.
+2.2.4-rasmda Darslar controlleri aks etgan, bu controller tanlangan kursning idsini olib, shu idga mos barcha darslar ro’yxatini chiqaradi. Id orqali tekshirilishi bu aynan biror kursga tegishli bo’lgan darslar ro’yxatini chiqarishda foydalaniladi, shunda boshqa idga ega darsliklar ro’yxatga qo’shilmaydi.
+
+2.2.5-rasm. DarsVideo Controlleri.
+2.2.5-rasmda DarsVideo controlleri aks etgan, bu controllerning vazifasi darsliklar ro’yxatidan aynan tanlangan darsni materiallarini aks ettirish. Bu materiallarga darslik nomi, videosi, yozma ma’lumotlari kiradi. Controller aynan tanlangan darslikni id orqali tekshirib ma’lumotlar bazasidan kerakli ma’lumotlarni oladi va foydalanuvchiga ko’rsatish uchun ma’lumotlarni interfeysga chiqaradi.
+Bilim darajani tekshirish moduli. Bu modul har bir tizimga kiritilgan yangi foydalanuvchi uchun ishlatiladi. Bunda yangi foydalanuvchining bilim darajasi tekshirib olinadi. Til bilish darajasiga qarab kursning foydalanuvchiga to’g’ri keladigan darajasi taklif etiladi. Buning asosiy sababi, foydalanuvchilarni sifatli bilim olishini ta’minlash, ular uchun zarur va qiziqarli bo’lgan, shu bilan bir qatorda o’z darajasidan kelib chiqqan holda yangi kontentlarni taklif qilish, yangi bilimlarni o’rgatish sanaladi.
+Har bir daraja tugatilgandan so’ng keyingi darajaga chiqish uchun foydalanuvchi test imtixonidan o’tadi, agar testni muvaffaqiyatli topshirsa, keying darajaga chiqishiga ruxsat beriladi va yangi darslar ochib beriladi, agar testni qoniqarli topshira olmasa keyingi darajaga o’tishiga ruxsat berilmaydi, ya’ni keying daraja darslari ochib berilmaydi, foydalanuvchi eski darslarni takrorlashi va testni qayta topshirishi zarur bo’ladi. Bu modul foydalanuvchilarni maqsadli va sifatli bilim olishlarini ta’minlab beradi, ya’ni ularga yaxshi o’qishlari uchun motivatsiya beradi.
+
+2.2.6-rasm. StartTest Controlleri.
+2.2.6-rasmda StartTest controlleri aks ettirilgan. Controller userManager atributi orqali foydalanuvchilarning darajasi haqida ma’lumotni oladi, agar yangi foydalanuvchi bo’lsa, tizim avtomatik tarzda beginner deb hisoblaydi. Test topshiruvchiga har bir daraja uchun 8 tadan savol beriladi va [HttpGet] atributi orqali testni tekshirishgacha bo’lgan jarayondagi qiymatlar tizimga yuklanadi.
+
+2.2.7-rasm. SubmitTest Controlleri 1-qism.
+
+2.2.8-rasm. SubmitTest Controlleri 2-qism.
+2.2.7 - 2.2.8-rasmlarda SubmitTest controlleri ko’rsatilgan. Bu controller StartTestdan kelgan javoblarni tekshirib foydalanuvchiga javob qaytarishga ixtisoslashgan.
+Administrator paneli. Bu modul tizim boshqaruvchisi uchun maxsus mo’ljallangan modul bo’lib, tizimni barcha boshqaruv imkoniyatlari shu modulda aks ettirilgan. Bunda administrator yangi foydalanuvchilarni tizimga kirgizishi, yangi darslarni yaratishi, ya’ni dars videosi va matnlarini kiritishi, foydalanuvchilarni tizimdan chiqarishi, aloqa bo’limiga kelgan savol va takliflar ustida amallar bajarishi mumkin.
+
+2.2.9-rasm. Foydalanuvchilarni tahrirlash uchun admin panel controlleri 1-qism.
+
+2.2.10-rasm. Foydalanuvchilarni tahrirlash uchun admin panel controlleri 2-qism.
+
+2.2.11-rasm. Foydalanuvchilarni tahrirlash uchun admin panel controlleri 3-qism.
+
+2.2.12-rasm. Foydalanuvchilarni tahrirlash uchun admin panel controlleri 4-qism.
+2.2.9 - 2.2.10 - 2.2.11 - 2.2.12-rasmlarda foydalanuvchilarni tahrirlash uchun admin panel controller kodlari aks ettirilgan. Bu yerda 9 ta controller kodlari bor. Foydalanuvchilarni ro’yxatini ko’rsatish uchun FoydalanuvchiAdminPanel controlleridan foydalaniladi. Yangi foydalanuvchini qo’shish uchun Create controlleridan foydalaniladi. Foydalanuvchi ma’lumotlarini tahrir qilish uchun Edit controlleridan foydalaniladi. Foydalanuvchi ma’lumotlarini o’chirish uchun Delete controlleridan foydalaniladi. Foydalanuvchilar haqida batafsil ma’lumot olish uchun Details controlleridan foydalaniladi.
+
+2.2.13-rasm. Darslarni tahrirlash uchun admin panel controlleri 1-qism.
+
+2.2.14-rasm. Darslarni tahrirlash uchun admin panel controlleri 2-qism.
+
+2.2.15-rasm. Darslarni tahrirlash uchun admin panel controlleri 3-qism.
+
+2.2.16-rasm. Darslarni tahrirlash uchun admin panel controlleri 4-qism.
+2.2.13 - 2.2.14 - 2.2.15 - 2.2.16-rasmlarda darslarni tahrirlash uchun admin panel controllerlar aks ettirilgan, ular orqali, yangi dars qo’shish, o’chirish, tahrirlash mumkin. DarsAdminPanel controlleri darslarni umumiy ro’yxatini chiqaradi. CreateDars controlleri yangi dars yaratish uchun xizmat qiladi. EditDars controlleri mavjud darslarni tahrirlash uchun foydalaniladi. DeleteDars va DeleteConfirmedDars controllerlari darslarni o’chirishda foydalaniladi. DetailsDars controlleri esa  darslar haqida batafsil ma’lumotlarni ko’rish uchun ishlatiladi. Bu darsliklar ustida bajarilayotgan o’zgarishlardan xabardor bo’lib turish uchun muhim.
+Aloqa moduli. Bu modulda foydalanuvchi o’zini qiziqtirgan savollarni yoki takliflarni administratorga berishi mumkin bo’ladi. Bu uchun foydalanuvchi ism familyasi, telefon raqamini qoldirishi kifoya qiladi. Bu savollar administratsiya bo’limida aks etadi va ular takliflar bilan shug’ullanishadi.
+
+2.2.17-rasm. Aloqa admin paneli.
+2.2.17-rasmda aloqa moduliga kelib tushgan so’rovlarni tahlil qilish uchun yaratilgan AloqaAdmin controlleri aks etgan, bu controller orqali barcha kelib tushgan so’rovlarni ko’rish va foydalanuvchilarning so’rovlarini bajarish mumkin.
+2.3. Foydalanuvchi interfeysi dizaynini yaratish
+Axborot tizimlarining yaxshi va samarali ishlashi, ya’ni foydalanuvchilar tomonidan oson foydalanilishi UI (Foydalanuvchi interfeysi)ga bog’liq hisoblanadi. Interfeys tizim va foydalanuvchi o’rtasidagi eng asosiy vosita hisoblanadi, chunki u ikki tomon orasidagi aloqani ta’minlab beradi. Shu sababli ham foydalanuvchi interfeysi bir qarashda tushunarli, sodda konstruktsiyaga ega, foydalanishga qulay bo’lishi kerak, foydalanuvchiga og’riqlar tug’dirmasligi darkor sanaladi. Foydalanuvchini tizimdan yana bir bor foydalanishi, tizim bilan aloqasini tiklashi uchun ham interfeys zo’r ishlangan bo’lishi kerak.[15]
+Foydalanishga qulay, tushunarli va sodda konstruktsiyaga ega foydalanuvchi interfeysini yaratishda dizaynning o’rni beqiyos sanaladi. Bunda interfeys ortiqcha elementlardan holi, foydalanuvchi e’tiborini faqat asosiy kontentga tortuvchi minimalistic bo’lishi kerak. Bu orqali foydalanuvchilarning kontentdan chalg’ishi oldi olinadi. Bundan keying o’rinda ranglar palitrasiga yaxshi e’tibor qaratish kerak, to’q, og’ir kontrastga ega ranglar o’rniga och, ko’zni charchatmaydigan ranglardan foydalanish maqsadga muvofiq sanaladi, shu orqali foydalanuvchini tizimda ko’proq qolishini, ko’zi tez charchab qolmasligin oldini olish mumkin. Oxirgi o’rinda tipografiyda, ya’ni yozuvlarning shriftlarini to’g’ri tanlash, turli jim jimador shriftlardan qochib o’qishga oson, foydalanuvchiga tanish va chiroyli minimalistik shriftlardan foydalanish talab etiladi.[16]
+Tizimni yaratishda veb dizayn texnologiyalari, jumladan HTML5, CSS3 va JavaScript texnologiyalaridan faol foydalanilgan, shu bilan bir qatorda interfeysni chiroyli dizaynga keltirishda Bootstrap5 texnologiyasidan faol foydalanilgan, Bootstrap5 ning tayyor stillaridan classlar orqali foydalanilgan. JavaScript tili orqali, animatsiyalar tayyorlangan va sayt qiziqarli shaklga keltirilgan.
+
+2.3.1-rasm. MalumotViewModel.
+2.3.1-rasmda MalumotViewModel aks ettirilgan. MalumotViewModel ma’lumotlar bazasidan kelgan ma’lumotlarni interfeysda aks ettirishda eng muhim rollardan birini o’ynaydi, ya’ni bazadan kelgan ma’lumot, MalumotViewModelda filter qilinadi, faqatgina so’ralgan kerakli ma’lumotlar MalumotViewModeldan olinadi. 
+
+2.3.2-rasm. LoginViewModel.
+2.3.2-rasmda LoginViewModel tasvirlangan. LoginViewModel autentifikatsiyada qo’llaniladi, ya’ni u orqali foydalanuvchilarning Login va Parollarini tekshirib darslarni ko’rishga ruxsat beriladi.
+
+2.3.3-rasm. ViewStart.
+2.3.3-rasmda ViewStart cshtml fayli aks ettirilgan, interfeysni optimallashtirish uchun layout texnologiyasidan foydalanish eng yaxshi yechim hisoblanadi, shu orqali yoziladigan kod kamayadi, barcha sahifalar uchun umumiy bo’lgan bo’lgan interfeys kodlarini layoutga yozib barcha sahifalarda uni qo’llasa bo’ladi.
+
+2.3.4-rasm. ViewImports.
+2.3.4-rasmda ViewImports cshtml fayli aks etgan, ViewImports fayli barcha sahifalarga tegishli bo’ladigan kodlarni yozish uchun qo’llaniladi. Misol uchun 2.3.4-rasmda ViewImportsga TagHelper qo’shish kodi yozilgan. Birgina shu kodni yozish orqali barcha sahifalarda hech qanday ortiqcha kodlarsiz TagHelperlar qo’shilgan. ViewImports cshtml fayli boshqa kodlarni ham shu kabi barcha ko’rinishlarga import qilib beradi, hamma ko’rinishlarga qo’llaniladigan kodlarni yozishda viewImportsni qo’llash eng optimal yechimlar hisoblanadi. Chunki, birinchidan toza kod yoziladi, ya’ni kod bir necha marotabadan takrorlanavermaydi, ikkinchidan dasturchi vaqti tejaladi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+III BOB. ONLINE TIL O’RGATUVCHI AXBOROT TIZIMIDAN FOYDALANISH YO’RIQNOMASI
+3.1. Foydalanuvchi uchun yo’riqnoma
+Foydalanuvchilar uchun tizimdan foydalanish yo’riqnomasini ko’rib chiqamiz:
+
+
+
+3.1.1-rasm. Bosh sahifa interfeysi.
+3.1.1-rasmda platformaning bosh sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin platforma haqida ma’lumot va ustozlar ro’yxati, ular haqida ozgina ma’lumot aks etadi. Bosh sahifada umumiy platforma haqida ma’lumot aks etishi kerak, ya’ni foydalanuvchi platformaga birinchi kirganida bosh sahifada platforma haqida umumiy ma’lumotni bilib olishi kerak, u shunchalik oson tuzilgan bo’lishi kerak-ki foydalanuvchi birinchi bor platformaga kirishni o’zida instinkt yoki navigatorlar orqali undan foydalana olishi kerak. Shu sababli ham saytda navigatsiya xususiyati mavjud, bu orqali foydalanuvchining har bir kirgan sahifasi ketma-ketligi saqlanib, foydalanuvchiga ko’rsatiladi.
+
+
+3.1.2-rasm. Biz haqimizda interfeysi.
+3.1.2-rasmda platformaning biz haqimizda sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin platforma haqida ma’lumot aks etadi. Bu sahifa asosan platforma haqidagi yangiliklar chop etiladigan sahifa sanaladi. Shu sahifa orqali platformadagi yangiliklar foydalanuvchilarga e’lon beriladi. Sahifa boshidagi navigatsion xususiyat universal bo’lib qaysi bo’limga sahifaga o’tilsa, sahifalar yo’li avtomatik ko’rsatilib turadi.
+
+
+3.1.3-rasm. Biz haqimizda interfeysi.
+3.1.3-rasmda platformaning ustozlar sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin ustozlar haqida ma’lumot aks etadi. Bu sahifa orqali foydalanuvchilar ustozlar haqida ma’lumotlarga ega bo’lishadi. Ustozlarning rasmlari, ism shariflari, shu bilan birga qaysi ustoz qaysi fandan dars berishi haqida ma’lumotlar aks ettirilgan. Bundan maqsad foydalanuvchilarda o’qituvchilarni tanlash imkoniyatini hosil qilish, ya’ni foydalanuvchilar o’zi xohlagan ustozdan bilim o’rganishi mumkin bo’ladi.
+
+
+3.1.4-rasm. Aloqa interfeysi.
+3.1.4-rasmda platformaning aloqa sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin foydalanuvchilar talab va takliflarini qoldirishlari mumkin bo’lgan forma joylashgan. Forma to’rtta kirish qiymat qabul qiladi, bular: foydalanuvchi ismi, foydalanuvchi emaili, foydalanuvchi o’qimoqchi bo’lgan yoki uning darajasida bo’lgan kurs nomi, foydalanuvchining takliflari yoki talabalari, extiyojlari yozilishi mumkin bo’lgan kommentariyadan tashkil topgan. Yangi foydalanuvchilar tizimga kirib aloqa bo’limiga murojaat qilganlaridan so’ng administratsiya bo’limi ularga profil ochib beradi va kurslar uchun ruxsatnomi bilan ta’minlaydi, shundan so’ng foydalanuvchi tizimda bemalol ta’lim olsa bo’ladi.
+
+
+3.1.5-rasm. Kurslar interfeysi.
+3.1.5-rasmda platformaning kurslar sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin platformadagi mavjud kurslar ro’yxati o’rin olgan, foydalanuvchilar o’zlari istagan kursni tanlab olishlari mumkin bo’ladi, agar darajalari tanlagan kurslariga yetsa. Bunda foydalanuvchilar test sinovi orqali tekshirib olinadi, shu bilan bir qatorda darajadan darajaga chiqish uchun ham kurs oxirida test sinovi topshirish zarur bo’ladi. Agar foydalanuvchi test sinovidan yaxshi o’tsa keyingi darajaning darsliklari avtomatik tarzda ochiladi va foydalanuvchi hech qanday qiyinchiliklarsiz keyingi daraja o’tib bilim olishni davom ettiradi, agar foydalanuvchi test sinovidan o’ta olmasa keyingi kurs ochilmaydi va avvalgi kursni qaytadan o’qish takrorlash talab qilinadi. Bu esa foydalanuvchini rivojlanishga undaydi, foydalanuvchi o’z ustida ishlashni ko’paytiradi.
+
+3.1.6-rasm. Darslar ro’yxati interfeysi.
+3.1.6-rasmda platformaning darslar ro’yxati sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin tanlangan kursdagi darsliklar ro’yxati aks ettirilgan. Foydalanuvchilar shu ketma ketlik orqali chet tillarini o’rganishlari mumkin bo’ladi, barcha kurslar shu tartibda joylashtirilgan. Barcha darsliklar birgalikda ochilishini, ya’ni foydalanuvchiga ketma-ket bir nechta darslarni ko’rish imkoniyatini berilishining asosiy sababi, tilni tezroq o’rganishga urg’u berishdir.
+
+3.1.7-rasm. Darslar interfeysi 1-qism.
+
+3.1.8-rasm. Darslar interfeysi 2-qism.
+3.1.7 – 3.1.8-rasmda platformaning darslar sahifasi aks ettirilgan, sahifaning boshlang’ich qismida platforma nomi, navigatorlar, autentifikatsiya uchun tugma joylashgan. Undan keyin tanlangan kurs nomi joylashgan bo’ladi. Undan so’ng darslik videosi va darslik haqida ma’lumot yozilgan bo’ladi. Foydalanuvchi darslik videosini ko’rib bo’lganidan so’ng darslik haqida yozma ma’lumotlar bilan tanishib chiqishi, tushunmagan, tushunarsiz joylari bo’lsa bilimlarini mustahkamlab olishi mumkin. 
+
+3.1.9-rasm. Test interfeysi.
+3.1.9-rasmda test oynasi ko’rsatilgan, foydalanuvchi yangi ro’yxatdan o’tganidan so’ng test topshirib darajasini aniqlaydi, har bir kurs oxirida ham alohida test sinovlari o’tkaziladi. Bu sinovlar foydalanuvchilarga bilimlariga mos kontent orqali dars o’tishni ta’minlab beradi. Shu bilan birga kurs oxiridagi test sinovlari o’quvchilarni ogohlikka chorlaydi, ya’ni bilim olmasdan turib keyingi darajaga o’tib bo’lmasligini foydalanuvchiga bildirib turadi. Bu factor foydalanuvchini motivatsiyalantirib o’z ustida ishlashga chorlab boradi.
+
+3.1.10-rasm. Autentifikatsiya interfeysi.
+3.1.10-rasmda autentifikatsiya oynasi ko’rsatilgan, foydalanuvchi bosh sahifadagi hoziroq qo’shiling tugmasini bosganda autentifikatsiya oynasi ochiladi va foydalanuvchilar o’z profillariga kirib kurslarda o’qishlari mumkin bo’ladi.
+3.2. Administratsiya paneli yo’riqnomasi
+Administratsiya bo’limidagi interfeyslar bilan tanishamiz.
+Administratsiya bo’limining vazifalari yangi foydalanuvchilarni tizimga kiritish, ularni tahrirlash, chiqarish, yangi darsliklarni tizimga qo’shish, tahrirlash, o’chirib tashlashni tashkil etadi. Administratsiya bo’limi uchun alohida interfeyslar ishlab chiqilgan, ya’ni yangi atributlar qo’shilgan. Bu atributlar oddiy foydalanuvchilarga ko’rinmaydi, ulardan faqat administratsiya bo’limi foydalanishi, umumiy tizimni tahrir qilishi mumkin bo’ladi.
+
+3.2.1-rasm. Administratsiya panelining bosh sahifasi.
+3.2.1-rasmda administratsiya panelining bosh sahifasi aks ettirilgan, bu bosh sahifa foydalanuvchilarnikidan farq qiladi, chunki bu sahifada foydalanuvchilar, darslar, aloqa kabi alohida sahifalar uchun havolalar joylashgan. Administratorlar havolasi orqali o’tilsa, foydalanuvchi ma’lumotlarini, darsliklar havolasi orqali o’tilsa darsliklarni yaratish, yangilash, o’qish va o’chirish imkoniyatlariga ega bo’ladilar. Aloqa sahifasida esa foydalanuvchilardan kelgan so’rovlar, talablar jadval shaklida yig’ilib boradi. Administratorlar ularni o’qib talab va takliflar bo’yicha ishlasalar bo’ladi.
+
+3.2.2-rasm. Foydalanuvchilar ro’yxati interfeysi.
+3.2.2-rasmda foydalanuvchilarning umumiy ro’yxati chiqadigan sahifa ko’rsatilgan. U orqali yangi foydalanuvchi qo’shish, o’chirish, tahrirlash, barcha ma’lumotlarni olish mumkin.
+
+3.2.3-rasm. Yangi foydalanuvchi yaratish interfeysi.
+3.2.3-rasmda tizimga yangi foydalanuvchi qo’shish oynasi tasvirlangan, administratorlar shu interfeys orqali yangi foydalanuvchilarni tizimga qo’shishadi. Administratorlar yangi foydalanuvchi ma’lumotlarini yozishadi va yaratish tugmasini bosish orqali yangi foydalanuvchini tizimga qo’shishadi.
+
+3.2.4-rasm. Foydalanuvchi ma’lumotlarini tahrirlash interfeysi.
+3.2.4-rasmda tizim foydalanuvchilarining ma’lumotlarini tahrirlash oynasi aks etgan. Administratorlar kerakli xususiyatni o’zgartirib saqlash tugmasini bosadi va foydalanuvchining ma’lumotlari o’zgaradi.
+
+3.2.5-rasm. Foydalanuvchi ma’lumotlarini o’chirish interfeysi.
+3.2.5-rasmda tizim foydalanuvchilarining ma’lumotlarini o’chirish oynasi aks etgan. Administratorlar o’chirishi kerak bo’lgan foydalanuvchining delete tugmasini bosadi va undan so’ng chiqqan oynadan O’chirish tugmasini tanlaydi. Foydalanuvchi ma’lumotlari tizimdan o’chiriladi. Agar noto’g’ri foydalanuvchi o’chirilayotgan bo’lsa, tasdiqlovchi oynada O’chirishni emas, Bekor qilish tugmasini tanlash kerak, shunda o’chirish amali bekor qilinadi va foydalanuvchi ma’lumotlari tizimda qoladi.
+
+3.2.6-rasm. Foydalanuvchi ma’lumotlari interfeysi.
+3.2.6-rasmda tizim foydalanuvchisining barcha ma’lumotlarini chiqaruvchi oyna tasvirlangan. Details tugmasini bosgandan so’ng foydalanuvchining barcha ma’lumotlari jadvalda aks etadi. Jumladan, foydalanuvchi ismi, foydalanuvchi familyasi, foydalanuvchi username’i va foydalanuvchi emaili. Orqaga tugmasini bosish orqali foydalanuvchilar jadvaliga qaytish mumkin bo’ladi. Foydalanuvchilar haqida batafsil ma’lumotlar kerak bo’lganda bu sahifa asqotadi.
+
+3.2.7-rasm. Darslar ro’yxati interfeysi.
+3.2.7-rasmda darslar ro’yxati interfeysi joylashgan, bu sahifa orqali yangi darsliklar yaratish, mavjud darsliklarni tahrir qilish, o’chirish yoki dars ma’lumotlarini batafsil ko’rish imkoniyatlariga ega bo’lish mumkin. Bu sahifada barcha darsliklar umumlashgan jadval holida administratsiya bo’limiga taqdim etiladi.
+
+3.2.8-rasm. Yangi dars yaratish interfeysi.
+3.2.8-rasmda yangi dars yaratish interfeysi aks etkan, bu sahifa yangi darsliklar yaratish ushun xizmat qiladi, buning uchun dars nomi, dars mavzusi, kurs idsi, dars haqida ma’lumot va dars videosini yuklash zarur. Barcha ma’lumotlar kiritilgandan so’ng saqlash tugmasi bosiladi va kiritilgan ma’lumotlar kurs idsiga mos ro’yxat Ichida saqlanadi.
+
+3.2.9-rasm. Darsni tahrirlash interfeysi.
+3.2.9-rasmda darsni tahrir qilish interfeysi aks etkan, bu sahifa mavjud darslarni tahrirlash ushun xizmat qiladi, bunda dars nomi, dars mavzusi, kurs idsi, dars haqida ma’lumot va dars videosini o’zgartirish mumkin. Barcha ma’lumotlar kiritilgandan so’ng saqlash tugmasi bosiladi va kiritilgan ma’lumotlar kurs idsiga mos ro’yxat Ichida saqlanadi.
+
+3.2.10-rasm. Darsni o’chirish interfeysi.
+3.2.10-rasmda tizimdagi darslarining ma’lumotlarini o’chirish oynasi aks etgan. Administratorlar o’chirishi kerak bo’lgan darslikda O’chrish tugmasini bosadi va undan so’ng chiqqan oynadan O’chirish tugmasini tanlaydi. Darslik ma’lumotlari tizimdan o’chiriladi. Agar noto’g’ri darslik o’chirilayotgan bo’lsa, tasdiqlovchi oynada O’chirishni emas, Bekor qilish tugmasini tanlash kerak, shunda o’chirish amali bekor qilinadi va darslik ma’lumotlari tizimda qoladi. Bu esa behosdan ma’lumotlar o’chib ketishini oldini oladi, ma’lumotlar himoyasini kuchaytiradi.
+
+3.2.11-rasm. Darsni o’chirish interfeysi.
+3.2.11-rasmda tizimdagi darsliklarning barcha ma’lumotlarini chiqaruvchi oyna tasvirlangan. Batafsil tugmasini bosgandan so’ng darslikning barcha ma’lumotlari jadvalda aks etadi. Jumladan, dars nomi, dars mavzusi, dars haqida, kurs idsi va dars videosi. Orqaga tugmasini bosish orqali darsliklar jadvaliga qaytish mumkin bo’ladi. Darsliklar haqida batafsil ma’lumotlar kerak bo’lganda bu sahifa asqotadi.
+
+3.2.12-rasm. Aloqa ma’lumotlari interfeysi.
+3.2.12-rasmda aloqa ma’lumotlari oynasi aks etgan. Bu sahifaga aloqa bo’limi orqali foydalanuvchilar tomonida yozilgan talablar va takliflar, istak va xohishlar yig’ilib boradi, administratorlar xabar yozgan foydalanuvchining emailiga javob yuborishadi. Bu sahifada aloqa modelining barcha xususiyatlari aks etgan xabar yuborgan foydalanuvchidan tortib yuborilgan xabar vaqtigacha ma’lumotlar bazasida saqlanadi.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+XULOSA
+Ushbu bitiruv malakaviy ishida “Online til o’rgatuvchi axborot tizimini yaratish” mavzusida hozirgi zamonaviy texnologiyalardan foydalangan holda foydalanuvchilarga, ya’ni o’quvchilarga chet tillarini mustaqil o’rganishga imkon beruvchi axborot tizimi ishlab chiqildi.  
+Tizim ASP.Net Core texnologiyasidan foydalangan holda yaratildi, ma’lumotlar bazasini boshqarishda Microsoft SQL Serverdan foydalanildi. 
+Bitiruv malakaviy ishining birinchi bobida online ta’lim haqida ma’lumotlar, ya’ni uning yaralishi, rivojlanish tarixi, yangi zamonaviy metodlar, usullar haqida batafsil ma’lumot berildi. Hozirda joriy etilgan va aktiv foydalaniladigan, zamonaviy va ommabop online til o’rgatuvchi axborot tizimlari tahlil qilindi, ularning afzalliklari birma bir izohlab chiqildi. Shu qatorda O’zbekistondagi ta’lim tizimida online ta’limning o’rni va pozitsiyasi, uning hozirgi holati, imkoniyatlari, kamchilik va ustunliklari, online ta’limdagi muammolar batafsil yoritib berildi. 
+Bitiruv malakaviy ishining ikkinchi bobida yaratilgan axborot tizimining texnik va funksional jihatlari, ya’ni ma’lumotlar bazasi modeli, tizimning arxitekturasi, funksional modullari, interfeys dizayni keng qamrovda tushuntirib yoritib berildi. Bunda ma’lumotlar bazasidagi har bir jadval alohida ta’riflab chiqildi, ular orasidagi bog’liqlik vizual tarzda ko’rsatib ta’riflandi, har bir model uchun alohida alohida ma’lumot berib chiqildi. Tizimning turli modullari haqida tushunchalar berib borildi, ya’ni tizim qanday modullarga bo’lingani, har bir modulning vazifasi va funksiyasi birma bir tushuntirib berildi. Foydalanuvchi interfeysi va veb dizayn haqida kerakli ma’lumotlar berildi, har bir ko’rinish alohida ta’riflab chiqildi.
+Bitiruv malakaviy ishining uchinchi bobida foydalanuvchilar uchun qo’llanmalar taqdim etildi, har bir foydalanuvchilar ushun alohida alohida tizimdan foydalanish yo’riqnomasi tuzib chiqildi, ya’ni oddiy foydalanuvchi uchun alohida, administratorlar uchun alohida, bu orqali tizimdan foydalanish yo’riqnomasi qulaylashtirildi, ortiqcha materiallardan holi faqat kerakli kontentlar berib borildi. Bu yordamida oddiy foydalanuvchilar va administratorlar alohida ajratib har bir qilinishi mumkin bo’lgan funksiyalar alohida sharxlab borildi.
+Yaratilgan axborot tizimi foydalanuvchilarga interaktiv videolar, yozma materiallar, test sinovlari orqali chet tilini samarali va mustahkam o’rganishga zamin yaratib beradi. Shu bilan birga tizim qulay interfeysga ega bo’lib yangi foydalanuvchilar uchun qiyinchilik tug’dirmaydi, foydalanishga oson va tushunarli qilib yaratilgan. Tizim boshqa foydalarga ham ega, chet tillarini o’zbek tilida o’rgatadi, foydalanuvchilar til o’rganishlari uchun mutlaqo bepul xizmat qiladi. Tizimning asosiy maqsadi, yurtimizdagi chet tilini biladigan aholi sonini ko’paytirish, o’zbek xalqini ilmli qilish. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FOYDALANILGAN ADABIYOTLAR
+O’zbekiston Respublikasi Prezidenti Shavkat Mirziyoyev. “Raqamli O’zbekiston – 2030” strategik dasturi. – Toshkent, 2020.
+Richards J. C., Rodgers T. S. Approaches and Methods in Language Teaching. – 4th ed. – Cambridge: Cambridge University Press, 2022. – 320 b.
+Bates A. W. Teaching in a Digital Age: Guidelines for Designing Teaching and Learning. – 2nd ed. – Vancouver: Tony Bates Associates Ltd., 2020. – 500 b.
+Chappelle C. A., Sauro S. (eds.). The Handbook of Technology and Language Learning. – Hoboken: Wiley-Blackwell, 2023. – 540 b.
+Johnson, M. L. Designing Online Learning for Adult Learners: A Practical Guide. — Routledge, 2021. — 210 b.
+Godwin-Jones R. Digital tools and language learning // Language Learning & Technology. – 2022. – Vol. 26, No. 2. – P. 10–21 b.
+Kessler G. Technology and the Future of Language Teaching // CALICO Journal. – 2020. – Vol. 37, No. 2. – P. 180–199 b.
+Nation I. S. P. Learning Vocabulary in Another Language. – 3rd ed. – Cambridge: Cambridge University Press, 2022. – 390 b.
+Harmer J. The Practice of English Language Teaching. – 6th ed. – London: Pearson Education, 2023. – 440 b.
+Ellis R. Task-Based Language Learning and Teaching. – Oxford: Oxford University Press, 2018. – 400 b.
+ Chappelle C. A., Sauro S. (eds.). The Handbook of Technology and Language Learning. – Hoboken: Wiley-Blackwell, 2023. – 540 b.
+ Freeman, A. Pro ASP.NET Core 3: Develop Cloud-Ready Web Applications Using MVC 3, Blazor, and Razor Pages. — Apress, 2020. — 281-340 b.
+ Coronel, C.; Morris, S. Database Systems: Design, Implementation, & Management. — Cengage Learning, 2020. — 411-460 b.
+ Coronel, C.; Morris, S. Database Systems: Design, Implementation, & Management. — Cengage Learning, 2020. — 650-702 b.
+ Krug, S.Don't Make Me Think, Revisited: A Common Sense Approach to Web Usability. — New Riders, 2020. — 216 b.
+ Wichary, M. Interface Design for Learning. — Rosenfeld Media, 2021. — 60 – 
+110 b.
+Internet saytlari:
+ Metanit.com.
+ W3Schools.com.
+ Wikipedia.uz.
+ Duolingo.com.
+ Englishonline.britishcouncil.org
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ILOVA
+using ProjectPlatform.Models;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.AspNetCore.Identity;
+var builder = WebApplication.CreateBuilder(args);
+builder.Services.AddMvc();
+builder.Services.AddDbContext<AppDbContext>(options =>
+options.UseSqlServer(builder.Configuration.
+GetConnectionString("DefaultConnection")));
+var app = builder.Build();
+app.UseStaticFiles();
+app.MapControllerRoute(
+    name: "Harry",
+    pattern: "{controller=Home}/{action=BoshSahifa}");
+app.Run();
+namespace ProjectPlatform.Models
+{
+    public class Platforma
+    {
+        public int Id { get; set; }
+        public string P_Nomi { get; set; }
+        public string P_Haqida { get; set; }
+        public string P_Rasm1 { get; set; }
+        public string P_Sarlavha { get; set; }
+        public string P_Haqida2 { get; set; }
+        public string P_Rasm2 { get; set; }
+        public ICollection<Oqituvchi> Oqituvchilar { get; set; }
+        public ICollection<Kurslar> Kurslar { get; set; }
+    }
+}
+
+namespace ProjectPlatform.Models
+{
+    public class Oqituvchi
+    {
+        public int Id { get; set; }
+        public string Ism { get; set; }
+        public string Familya { get; set; }
+        public string Sharif { get; set; }
+        public DateTime Tugil_kuni { get; set; }
+        public string BIO { get; set; }
+        public string O_Rasm { get; set; }
+        public int PlatformaId { get; set; }
+        public Platforma Platforma { get; set; }
+        public ICollection<KursOqituvchi> KursOqituvchilar { get; set; }
+    }
+}
+
+namespace ProjectPlatform.Models
+{
+    public class Kurslar
+    {
+        public int Id { get; set; }
+        public string Kurs_nomi { get; set; }
+        public string Kurs_haqida { get; set; }
+        public string Kurs_foto { get; set; }
+        public int PlatformaId {  get; set; }
+        public Platforma Platforma { get; set; }
+        public ICollection<KursOqituvchi> KursOqituvchilar { get; set; }
+        public ICollection<Dars> Darslar { get; set; }
+        
+        public ICollection<UserKurs> UserKurs { get; set; }
+    }
+}
+
+namespace ProjectPlatform.Models
+{
+    public class KursOqituvchi
+    {
+        public int Id { get; set; }
+        public int? OqituvchiId { get; set; }
+        public Oqituvchi? Oqituvchi { get; set; }
+        public int? KurslarId { get; set; }
+        public Kurslar? Kurs { get; set; }
+    }
+}
+
+namespace ProjectPlatform.Models
+{
+    public class Dars
+    {
+        public int Id { get; set; }
+        public string Dars_mavzu { get; set; }
+        public string Dars_videos { get; set; }
+        public string Dars_haqida { get; set; }
+        public string Dars_nomi { get; set; }
+        public int KurslarId { get; set; }
+        public Kurslar Kurs { get; set; }
+
+        public static implicit operator Dars(Task<List<Dars>> v)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}
+namespace ProjectPlatform.Models
+{
+    public class Test
+    {
+        public int Id { get; set; }
+        public string Test_level { get; set; }
+        public string Test_question { get; set; }
+        public string Variant_A { get; set; }
+        public string Variant_B { get; set; }
+        public string Variant_C { get; set; }
+        public string Variant_D { get; set; }
+        public string Togri_javob { get; set; }
+        public int KurslarId { get; set; }
+        public Kurslar Kurslar {  get; set; }
+    }
+}
+using Microsoft.EntityFrameworkCore;
+using System;
+
+namespace ProjectPlatform.Models
+{
+    public class AppDbContext:DbContext
+    {
+        public AppDbContext(DbContextOptions<AppDbContext> options)
+        : base(options)
+        {
+
+        }
+        public DbSet<Platforma> Platforma { get; set; }
+        public DbSet<Oqituvchi> Oqituvchilar { get; set; }
+        public DbSet<Kurslar> Kurslar { get; set; }
+        public DbSet<KursOqituvchi> KursOqituvchilar { get; set; }
+        public DbSet<Aloqa> Aloqalar { get; set; }
+        public DbSet<Dars> Darslar { get; set; }
+        public DbSet<User> Users { get; set; }
+        public DbSet<UserKurs> UserKurs { get; set; }
+        public DbSet<Test> Tests { get; set; }
+    }
+}
+using Microsoft.AspNetCore.Identity;
+
+namespace ProjectPlatform.Models
+{
+    public class ApplicationUser:IdentityUser
+    {
+        public string? Level { get; set; } = "Beginner";
+    }
+}
+namespace ProjectPlatform.Models.ViewModels
+{
+    public class MalumotViewModel
+    {
+        public Platforma Platforma { get; set; }
+        public IEnumerable<Oqituvchi> Oqituvchilar { get; set; }
+        public Oqituvchi? Oqituvchi { get; set; }
+        public IEnumerable<Kurslar> Kurslar { get; set; }
+        public Kurslar? Kurs { get; set; }
+        public Aloqa? Aloqa { get; set; }
+        public Dars Dars_video { get; set; }
+        public IEnumerable<Dars> Dars { get; set; }
+        public Dars Dars_single { get; set; }
+        public IEnumerable<User> Users { get; set; }
+        //public Dars? Dars { get; set; }
+    }
+}
+    namespace ProjectPlatform.Models.ViewModels
+{
+    public class LoginViewModel
+    {
+        public string Username { get; set; }
+        public string Password { get; set; }
+    }
+}
+@{
+    Layout = "_Layout";
+}
+
+@addTagHelper ,Microsoft.AspNetCore.Mvc.TagHelpers
+
+@model ProjectPlatform.Models.ViewModels.MalumotViewModel
+@{
+    var currentAction = ViewContext.RouteData.Values["action"].ToString();
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Ingliz tili kurslari</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="~/img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="~/lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="~/css/style.css" rel="stylesheet">
+
+    @ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"> @
+    <link rel="stylesheet" href="style2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    @ <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"> @
+</head>
+
+<body>
+
+    @RenderBody();
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="~/lib/easing/easing.min.js"></script>
+    <script src="~/lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="~/mail/jqBootstrapValidation.min.js"></script>
+    <script src="~/mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="~/js/main.js"></script>
+</body>
+
+</html>
+@model ProjectPlatform.Models.ViewModels.MalumotViewModel
+@{
+    var currentAction = ViewContext.RouteData.Values["action"].ToString();
+}
+<!-- Topbar Start -->
+<div class="container-fluid d-none d-lg-block">
+    <div class="row align-items-center py-4 px-xl-5">
+        <div class="col-lg-3">
+            <a href="" class="text-decoration-none">
+                <h1 class="m-0"><span class="text-primary">HARRY'S</span>COURSES</h1>
+            </a>
+        </div>
+    </div>
+</div>
+<!-- Topbar End -->
+<!-- Navbar Start -->
+<div class="container-fluid">
+    <div class="row border-top px-xl-5">
+        <div class="col-lg-9">
+            <nav class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0">
+                <a href="" class="text-decoration-none d-block d-lg-none">
+                    <h1 class="m-0"><span class="text-primary">E</span>COURSES</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse" style="margin-left:450px">
+                     <div class="navbar-nav py-0"> 
+                        <a asp-action="BoshSahifa" asp-controller="Home" class="nav-item nav-link @(currentAction=="BoshSahifa"?"active":"")">Foydalanuvchilar</a>
+                        <a asp-action="PlatformaHaqida" class="nav-item nav-link @(currentAction == "PlatformaHaqida" ? "active" : "")">Darsliklar</a>
+                         <a asp-action="Kurslar" class="nav-item nav-link @(currentAction == "Kurslar" ? "active" : "")">Kurslar</a> 
+                         <a asp-action="Ustozlar" class="nav-item nav-link @(currentAction == "Ustozlar" ? "active" : "")">Ustozlar</a> 
+                        <a asp-action="Aloqa" class="nav-item nav-link @(currentAction == "Aloqa" ? "active" : "")">Aloqa</a>
+                     </div> 
+                    @ <a class="btn btn-primary py-2 px-4 ml-auto d-none d-lg-block nav-link @(currentAction == "Entering" ? "active" : "")" >Hoziroq qo'shiling</a> @
+                </div>
+            </nav>
+        </div>
+    </div>
+</div>
+
+<div class="container-fluid p-0 pb-5 mb-5">
+    <div id="header-carousel" class="carousel slide carousel-fade" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#header-carousel" data-slide-to="0" class="active"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active" style="min-height: 300px;">
+                <img class="position-relative w-100" src="~/img/carousel-1.jpg" style="min-height: 300px; object-fit: cover;">
+                <div class="carousel-caption d-flex align-items-center justify-content-center">
+                    <div class="p-5" style="width: 100%; max-width: 900px;">
+                        <h5 class="text-white text-uppercase mb-md-3">Eng zo'r online ingliz tili kurslari</h5>
+                        <h1 class="display-3 text-white mb-md-4">
+                            Sizning uyingizdan eng zo'r ta'lim
+                        </h1>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Carousel End -->
+<!-- About Start -->
+<div class="container-fluid py-5">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-5">
+                <img class="img-fluid rounded mb-4 mb-lg-0" src="@Model.Platforma.P_Rasm2" alt="">
+            </div>
+            <div class="col-lg-7">
+                <div class="text-left mb-4">
+                    <h5 class="text-primary text-uppercase mb-3" style="letter-spacing: 5px;">Biz haqimizda</h5>
+                    <h1>@Model.Platforma.P_Sarlavha</h1>
+                </div>
+                <p>@Model.Platforma.P_Haqida2</p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+<!-- Team Start -->
+<div class="container-fluid py-5">
+    <div class="container pt-5 pb-3">
+        <div class="text-center mb-5">
+            <h5 class="text-primary text-uppercase mb-3" style="letter-spacing: 5px;">Ustozlar</h5>
+            <h1>Bizning ustozlar bilan tanishing</h1>
+        </div>
+        <div class="row">
+            @foreach (var i in Model.Oqituvchilar)
+            {
+                <div class="col-md-6 col-lg-3 text-center team mb-4">
+                    <div class="team-item rounded overflow-hidden mb-2">
+                    <div class="team-img position-relative">
+                        <img class="img-fluid" src="@i.O_Rasm" alt="">
+                        <div class="team-social">
+                            <a class="btn btn-outline-light btn-square mx-1" href="#"><i class="fab fa-twitter"></i></a>
+                            <a class="btn btn-outline-light btn-square mx-1" href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a class="btn btn-outline-light btn-square mx-1" href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="bg-secondary p-4">
+                        <h5>@i.Familya @i.Ism @i.Sharif</h5>
+                        <p class="m-0">@i.BIO</p>
+                    </div>
+                </div>
+            </div>
+            }
+        </div>
+    </div>
+</div>
+<!-- Team End -->
+<div class="container-fluid bg-dark text-white border-top py-4 px-sm-3 px-md-5" style="border-color: rgba(256, 256, 256, .1) !important;">
+    <div class="row">
+        <div class="col-lg-6 text-center text-md-left mb-3 mb-md-0">
+            <p class="m-0 text-white">
+                &copy; <a href="#">Domen nomi</a>. Barcha huquqlar himoyalangan. <a href="https://htmlcodex.com">HTML Codex</a> tomonidan ishlab chiqilgan
+            </p>
+        </div>
+        <div class="col-lg-6 text-center text-md-right">
+            <ul class="nav d-inline-flex">
+                <li class="nav-item">
+                    <a class="nav-link text-white py-0" href="#">Maxfiylik</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white py-0" href="#">Shartlar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white py-0" href="#">FAQlar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-white py-0" href="#">Yordam</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+<!-- Back to Top -->
+<a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="fa fa-angle-double-up"></i></a>

@@ -1,0 +1,2323 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\fine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\fine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\AppData\\Local\\Temp\\iaqaveax..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:sqlquery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\kitob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\kitob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\shared\\_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\shared\\_navbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\message\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\message\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\message\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\message\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\contactmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\bildirishnoma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\bildirishnoma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\book_media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\book_media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\beruv\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\beruv\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\bookcopycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\bookcopycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\beruv\\issuefrombron.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\beruv\\issuefrombron.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\beruvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\beruvcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\beruv\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\beruv\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\broncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\broncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\finecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\beruv\\issuebookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\beruv\\issuebookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\loan\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\beruv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\beruv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\shared\\_userlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\kitobmuallif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\kitobmuallif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\kitobkategoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\kitobkategoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413224242_FixShadowProperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260413224242_FixShadowProperties.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413221322_order1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260413221322_order1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\cart\\paymentredirect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\cart\\paymentredirect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\book\\detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:extensions\\sessionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\purchase\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\purchase\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\reservation\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\bron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\bron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\homeviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\bookcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\bookcardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\recentbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\recentbookviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\kategoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\kategoriya.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\jarima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\jarima.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\faoliyatlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\faoliyatlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\reyting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\reyting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\muallif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\muallif.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\kitobnusxa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\kitobnusxa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\home\\search.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\AppData\\Local\\Temp\\rvezghjc..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\AppData\\Local\\Temp\\1zfgyoo4..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\book_media_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\book_media_detail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\sotuv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\sotuv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\bookcopy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\bookcopy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\cart\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\cart\\cartviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\profile\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\profile\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\profile\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:wwwroot\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\user\\views\\home\\book_media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\user\\views\\home\\book_media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\bookcopy\\bookcopyeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\bookcopy\\bookcopyeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\bookcopy\\bookcopycreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\bookcopy\\bookcopycreateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\bookcopy\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\bookcopy\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\bookcopy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\bookcopy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\book\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\bron\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\bron\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\kitob\\kitobcrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\kitob\\kitobcrudviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\fine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\fine\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\user\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\user\\usereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\user\\usereditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\user\\userindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\user\\userindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\author\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\author\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\author\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\author\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\account\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\changepasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\AppData\\Local\\Temp\\lfdquvpm..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\forgotpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\resetpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\resetpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\forgotpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\resetpasswordviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\models\\viewmodels\\account\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:models\\viewmodels\\account\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\services.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260224030131_birchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260224030131_birchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\bron\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\bron\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:views\\home\\news.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260320202823_yetti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260320202823_yetti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260327084950_sotuv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260327084950_sotuv1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260323185018_sotuv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260323185018_sotuv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260413230159_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260413230159_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260413215210_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260413215210_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|c:\\users\\samandar\\source\\repos\\kutubxonaat\\migrations\\20260414044611_addcontactmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F052ABD2-5359-4CDD-AB1A-8D27F7CD046E}|KutubxonaAt.csproj|solutionrelative:migrations\\20260414044611_addcontactmessages.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Foydalanuvchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Foydalanuvchi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1641,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAABQVAAAAAAAAAAAiwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-04-15T13:27:10.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FineController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\FineController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\FineController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\FineController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\FineController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:27:30.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA/wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:41:44.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-23T16:03:55.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:16:14.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Fine\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Fine\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Fine\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Fine\\Index.cshtml",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwEUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:38:06.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:25:37.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\BookController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T15:54:59.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:48:13.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:40:39.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T19:38:39.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:39:34.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:02:10.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:48:05.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T19:17:32.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "iaqaveax..sql",
+              "DocumentMoniker": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\iaqaveax..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\iaqaveax..sql",
+              "ToolTip": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\iaqaveax..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\iaqaveax..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-14T11:40:25.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Kitob.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Kitob.cs",
+              "RelativeDocumentMoniker": "Models\\Kitob.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Kitob.cs",
+              "RelativeToolTip": "Models\\Kitob.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAgwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:27:37.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAAAEUBAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T16:05:13.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAN0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T01:33:28.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAYwKwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T16:10:54.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SQLQuery1.sql",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "SQLQuery1.sql",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\SQLQuery1.sql",
+              "RelativeToolTip": "SQLQuery1.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-03T10:51:07.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAJIAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T18:45:57.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\LoanController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:26:20.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\MessageController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\MessageController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\MessageController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvyEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T05:03:58.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Sidebar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_Sidebar.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Sidebar.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_Sidebar.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Sidebar.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAFcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:03:39.454Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "_Navbar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_Navbar.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_Navbar.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_Navbar.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:03:07.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:04:15.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Message\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Message\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Message\\Details.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Message\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T05:13:27.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Message\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Message\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Message\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Message\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T05:10:45.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ContactMessage.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ContactMessage.cs",
+              "RelativeDocumentMoniker": "Models\\ContactMessage.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ContactMessage.cs",
+              "RelativeToolTip": "Models\\ContactMessage.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA9wCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T04:36:02.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 142,
+              "Title": "20260414044611_AddContactMessages.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260414044611_AddContactMessages.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260414044611_AddContactMessages.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260414044611_AddContactMessages.cs",
+              "RelativeToolTip": "Migrations\\20260414044611_AddContactMessages.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T04:46:11.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Book_media.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Book_media.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Book_media.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Book_media.cshtml",
+              "RelativeToolTip": "Views\\Home\\Book_media.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T01:47:36.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBcAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:40:50.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Beruv\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Beruv\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwB0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:36:32.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Bildirishnoma.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Bildirishnoma.cs",
+              "RelativeDocumentMoniker": "Models\\Bildirishnoma.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Bildirishnoma.cs",
+              "RelativeToolTip": "Models\\Bildirishnoma.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:29:27.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "BookCopyController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BookCopyController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BookCopyController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BookCopyController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BookCopyController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAcwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:47:33.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Book\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAiwFwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T15:56:16.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IssueFromBron.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\IssueFromBron.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Beruv\\IssueFromBron.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\IssueFromBron.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Beruv\\IssueFromBron.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwD4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-14T01:55:09.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BeruvController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BeruvController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BeruvController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BeruvController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BeruvController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:33:47.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Beruv\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Beruv\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Beruv\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:36:44.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FineController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\FineController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\FineController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\FineController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\FineController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:41:26.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "BronController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BronController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BronController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BronController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BronController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwv0AAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:31:26.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\BookController.cs",
+              "ViewState": "AgIAACIBAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:02:35.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IssueBookViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Beruv\\IssueBookViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Beruv\\IssueBookViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Beruv\\IssueBookViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Beruv\\IssueBookViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:35:14.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Loan\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Loan\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Loan\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Loan\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:36:47.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Beruv.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Beruv.cs",
+              "RelativeDocumentMoniker": "Models\\Beruv.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Beruv.cs",
+              "RelativeToolTip": "Models\\Beruv.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:29:00.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA/wAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:49:42.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:48:42.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_UserLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Shared\\_UserLayout.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Shared\\_UserLayout.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Shared\\_UserLayout.cshtml",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAiwLEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:21:20.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAcwFQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:26:54.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T03:06:37.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T23:13:07.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoBAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:20:40.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T09:15:51.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 140,
+              "Title": "20260413230159_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413230159_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260413230159_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413230159_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260413230159_InitialCreate.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T23:01:59.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "KitobKategoriya.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobKategoriya.cs",
+              "RelativeDocumentMoniker": "Models\\KitobKategoriya.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobKategoriya.cs",
+              "RelativeToolTip": "Models\\KitobKategoriya.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:28:43.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "20260413224242_FixShadowProperties.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413224242_FixShadowProperties.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260413224242_FixShadowProperties.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413224242_FixShadowProperties.cs",
+              "RelativeToolTip": "Migrations\\20260413224242_FixShadowProperties.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T22:42:42.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "20260413221322_order1.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413221322_order1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260413221322_order1.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413221322_order1.cs",
+              "RelativeToolTip": "Migrations\\20260413221322_order1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T22:13:22.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "KitobMuallif.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobMuallif.cs",
+              "RelativeDocumentMoniker": "Models\\KitobMuallif.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobMuallif.cs",
+              "RelativeToolTip": "Models\\KitobMuallif.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:28:53.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PaymentRedirect.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\PaymentRedirect.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Cart\\PaymentRedirect.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\PaymentRedirect.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Cart\\PaymentRedirect.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T21:55:52.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-13T21:54:54.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Detail.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Book\\Detail.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Book\\Detail.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Book\\Detail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T15:56:00.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAiwFYAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T18:41:13.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Areas\\User\\Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Areas\\User\\Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:32:04.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 141,
+              "Title": "20260413215210_order.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413215210_order.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260413215210_order.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260413215210_order.cs",
+              "RelativeToolTip": "Migrations\\20260413215210_order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:52:10.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "SessionExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Extensions\\SessionExtensions.cs",
+              "RelativeDocumentMoniker": "Extensions\\SessionExtensions.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Extensions\\SessionExtensions.cs",
+              "RelativeToolTip": "Extensions\\SessionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:50:47.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T21:49:07.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAANMAAAAAAAAAAAAiwO4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T18:43:47.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Purchase\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Purchase\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Purchase\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Purchase\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T18:47:50.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Reservation\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Reservation\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Reservation\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Reservation\\Index.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:37:45.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Bron.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Bron.cs",
+              "RelativeDocumentMoniker": "Models\\Bron.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Bron.cs",
+              "RelativeToolTip": "Models\\Bron.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wBcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:16:13.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHkBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T16:08:17.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "HomeViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\HomeViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\HomeViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\HomeViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAYwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:46:48.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "BookCardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCardViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\BookCardViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCardViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\BookCardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T18:55:50.775Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "RecentBookViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\RecentBookViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\RecentBookViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\RecentBookViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\RecentBookViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:54:15.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Kategoriya.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Kategoriya.cs",
+              "RelativeDocumentMoniker": "Models\\Kategoriya.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Kategoriya.cs",
+              "RelativeToolTip": "Models\\Kategoriya.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:28:35.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Jarima.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Jarima.cs",
+              "RelativeDocumentMoniker": "Models\\Jarima.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Jarima.cs",
+              "RelativeToolTip": "Models\\Jarima.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwCMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:29:19.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "FaoliyatLog.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\FaoliyatLog.cs",
+              "RelativeDocumentMoniker": "Models\\FaoliyatLog.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\FaoliyatLog.cs",
+              "RelativeToolTip": "Models\\FaoliyatLog.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:29:45.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Reyting.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Reyting.cs",
+              "RelativeDocumentMoniker": "Models\\Reyting.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Reyting.cs",
+              "RelativeToolTip": "Models\\Reyting.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:29:38.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Muallif.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Muallif.cs",
+              "RelativeDocumentMoniker": "Models\\Muallif.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Muallif.cs",
+              "RelativeToolTip": "Models\\Muallif.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:28:24.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "KitobNusxa.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobNusxa.cs",
+              "RelativeDocumentMoniker": "Models\\KitobNusxa.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\KitobNusxa.cs",
+              "RelativeToolTip": "Models\\KitobNusxa.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:28:10.352Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Search.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Search.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Home\\Search.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Search.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Home\\Search.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-12T08:00:37.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T09:16:05.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "rvezghjc..sql",
+              "DocumentMoniker": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\rvezghjc..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\rvezghjc..sql",
+              "ToolTip": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\rvezghjc..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\rvezghjc..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-05T19:47:47.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 143,
+              "Title": "Foydalanuvchi.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Foydalanuvchi.cs",
+              "RelativeDocumentMoniker": "Models\\Foydalanuvchi.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Foydalanuvchi.cs",
+              "RelativeToolTip": "Models\\Foydalanuvchi.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAwwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:27:13.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Sotuv.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Sotuv.cs",
+              "RelativeDocumentMoniker": "Models\\Sotuv.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\Sotuv.cs",
+              "RelativeToolTip": "Models\\Sotuv.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:39:37.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Book_media_detail.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Book_media_detail.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Book_media_detail.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Book_media_detail.cshtml",
+              "RelativeToolTip": "Views\\Home\\Book_media_detail.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T01:30:31.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "1zfgyoo4..sql",
+              "DocumentMoniker": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\1zfgyoo4..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\1zfgyoo4..sql",
+              "ToolTip": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\1zfgyoo4..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\1zfgyoo4..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-05T19:26:53.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\BookCopy\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\BookCopy\\Index.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAkwGgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:51:01.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "20260327084950_sotuv1.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260327084950_sotuv1.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260327084950_sotuv1.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260327084950_sotuv1.cs",
+              "RelativeToolTip": "Migrations\\20260327084950_sotuv1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T08:49:50.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 139,
+              "Title": "20260323185018_sotuv.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260323185018_sotuv.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260323185018_sotuv.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260323185018_sotuv.cs",
+              "RelativeToolTip": "Migrations\\20260323185018_sotuv.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:50:18.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "CartViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Cart\\CartViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Cart\\CartViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Cart\\CartViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Cart\\CartViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T18:38:44.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Profile\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Profile\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Profile\\ChangePassword.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Profile\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:35:07.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Profile\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Profile\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Profile\\Index.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Profile\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAOEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:34:06.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\wwwroot\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\style.css",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\wwwroot\\style.css",
+              "RelativeToolTip": "wwwroot\\style.css",
+              "ViewState": "AgIAAM5ZAAAAAAAAAAAgwOFZAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-02-24T03:24:37.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "News.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\News.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Home\\News.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\News.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Home\\News.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-23T18:02:41.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:32:00.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T08:22:47.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T09:24:35.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Book_media.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Book_media.cshtml",
+              "RelativeDocumentMoniker": "Areas\\User\\Views\\Home\\Book_media.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\User\\Views\\Home\\Book_media.cshtml",
+              "RelativeToolTip": "Areas\\User\\Views\\Home\\Book_media.cshtml",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T09:12:01.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAAIAAACGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:56:28.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "BookCopyEditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCopy\\BookCopyEditViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\BookCopy\\BookCopyEditViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCopy\\BookCopyEditViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\BookCopy\\BookCopyEditViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:50:23.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "BookCopyCreateViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCopy\\BookCopyCreateViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\BookCopy\\BookCopyCreateViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\BookCopy\\BookCopyCreateViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\BookCopy\\BookCopyCreateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:49:48.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\BookCopy\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\BookCopy\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:52:13.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\BookCopy\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\BookCopy\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\BookCopy\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:52:47.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Book\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:06:31.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Book\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:08:06.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Book\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Book\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Book\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:07:27.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Bron\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Bron\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Bron\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Bron\\Index.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:31:40.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "KitobCrudViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Kitob\\KitobCrudViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Kitob\\KitobCrudViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Kitob\\KitobCrudViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Kitob\\KitobCrudViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:01:38.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Fine\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Fine\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Fine\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Fine\\Index.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:41:59.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "20260320202823_yetti.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260320202823_yetti.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260320202823_yetti.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260320202823_yetti.cs",
+              "RelativeToolTip": "Migrations\\20260320202823_yetti.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:28:23.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\UserController.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAAALkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:13:14.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\Edit.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:17:34.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T20:18:44.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "UserEditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\User\\UserEditViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\User\\UserEditViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\User\\UserEditViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\User\\UserEditViewModel.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:12:38.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "UserIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\User\\UserIndexViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\User\\UserIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\User\\UserIndexViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\User\\UserIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T20:15:37.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Author\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:57:23.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Author\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Author\\Create.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:56:44.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Index.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Author\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Author\\Index.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Author\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:56:12.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "AuthorController.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Controllers\\AuthorController.cs",
+              "RelativeToolTip": "Areas\\Admin\\Controllers\\AuthorController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T19:55:48.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:41:10.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:40:30.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\Account\\ChangePassword.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\Account\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:19:52.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:27:00.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "ChangePasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ChangePasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\ChangePasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ChangePasswordViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\ChangePasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:44:47.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T19:05:38.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "lfdquvpm..sql",
+              "DocumentMoniker": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\lfdquvpm..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\lfdquvpm..sql",
+              "ToolTip": "C:\\Users\\Samandar\\AppData\\Local\\Temp\\lfdquvpm..sql",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\lfdquvpm..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-03-20T18:17:45.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "ResetPasswordConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ResetPasswordConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ResetPasswordConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ResetPasswordConfirmation.cshtml",
+              "RelativeToolTip": "Views\\Account\\ResetPasswordConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:41:48.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "ForgotPasswordConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPasswordConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:39:19.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T03:11:19.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:40:04.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T10:36:37.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T03:16:00.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "ForgotPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ForgotPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\ForgotPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ForgotPasswordViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\ForgotPasswordViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:28:45.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "ResetPasswordViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ResetPasswordViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\ResetPasswordViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ResetPasswordViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\ResetPasswordViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T10:29:57.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\LoginViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:36:46.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\RegisterViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\RegisterViewModel.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAwwAIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:38:35.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ViewModels\\Account\\ProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Models\\ViewModels\\Account\\ProfileViewModel.cs",
+              "RelativeToolTip": "Models\\ViewModels\\Account\\ProfileViewModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAIwD8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T02:39:06.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-23T16:11:22.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "Services.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Services.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Services.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\Services.cshtml",
+              "RelativeToolTip": "Views\\Home\\Services.cshtml",
+              "ViewState": "AgIAACgCAAAAAAAAAAAAwDUCAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T01:40:58.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "20260224030131_Birchi.cs",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260224030131_Birchi.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260224030131_Birchi.cs",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Migrations\\20260224030131_Birchi.cs",
+              "RelativeToolTip": "Migrations\\20260224030131_Birchi.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T03:01:31.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Bron\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Bron\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Bron\\Index.cshtml",
+              "RelativeToolTip": "Views\\Bron\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T02:15:27.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "News.cshtml",
+              "DocumentMoniker": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\News.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\News.cshtml",
+              "ToolTip": "C:\\Users\\Samandar\\source\\repos\\KutubxonaAt\\Views\\Home\\News.cshtml",
+              "RelativeToolTip": "Views\\Home\\News.cshtml",
+              "ViewState": "AgIAAHcBAAAAAAAAAAAAAIQBAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-24T01:43:12.001Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1641,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
